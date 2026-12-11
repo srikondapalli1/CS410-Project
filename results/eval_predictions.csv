@@ -1,0 +1,201 @@
+unit_id,text,aspect,sentiment,sem_aspect,sem_eval_aspect,kw_aspect,kw_eval_aspect,sem_label,sem_score,kw_label,kw_score
+12899,I got this for the office to minimize the office noise,other,mixed,noise_cancelling,other,noise_cancelling,other,mixed,0.24843663,mixed,0.0
+621,They come packaged very nicely and held up during the school year,build,positive,shipping,shipping,other,other,positive,0.9395687,positive,0.44043357076016854
+24749,Now my husbamd wants some!!!,other,positive,other,other,other,other,positive,0.70298713,mixed,0.0
+16886,There are still cheaper alternatives on Amazon that offer fairly similar sound,price,negative,sound,sound,sound,sound,positive,0.3909783,positive,0.1778575604636294
+7493,"Nice comfortable headphones with good sound quality, noise cancellation and love ng battery life",comfort,positive,sound,sound,noise_cancelling,other,positive,0.9574,positive,0.9216604846559903
+39757,"if I am laying down, sometimes they slip off",comfort,negative,comfort,comfort,other,other,mixed,-0.1072446,mixed,0.0
+3520,All I have to say is really good bang for your buck,price,positive,price,price,other,other,positive,0.8991603,positive,0.44043357076016854
+777,still durable for these kids,build,positive,build,build,build,build,positive,0.5845267,mixed,0.0
+20675,Amazon is unable to honor the price or do a direct replacement,shipping,negative,shipping,shipping,shipping,shipping,negative,-0.8139078,positive,0.5993731596731062
+41700,it is good enough,other,mixed,price,price,other,other,positive,0.6805689,positive,0.44043357076016854
+39189,"Cheap, flimsy crap",build,negative,price,price,build,build,negative,-0.8553109,negative,-0.38181916792267817
+37470,Really cheap product - my daughter was so sad that they broke so quickly,build,negative,build,build,price,price,negative,-0.92200977,negative,-0.7095601949854891
+5729,He says the earpiece he picked fits great and stays in & the sound quality is great!,comfort,positive,comfort,comfort,comfort,comfort,positive,0.98173827,positive,0.8481222655051033
+5618,I simply love them!!,other,positive,general,other,other,other,positive,0.97778034,positive,0.6369499429264264
+25273,I especially like that you never need an adapter the cord flips from 1/4 inch to mini plug,build,positive,build,build,build,build,positive,0.84934753,positive,0.3611575592573076
+21991,"These Buds are priced right, sound is better than expected, battery life is aprx 4 to 5 hours of constant use",price,positive,sound,sound,battery,battery,positive,0.9464791,positive,0.44043357076016854
+12111,These are really comfortable with great quality sound and a long life,comfort,positive,sound,sound,battery,battery,positive,0.9739606,positive,0.812604508328942
+22088,"Whether it’s one ear or both, I still can’t hear clearly even with the volume turned all the way up",sound,negative,comfort,comfort,sound,sound,negative,-0.73773474,positive,0.401923825269382
+29043,notice the difference when wearing the XM4,other,mixed,price,price,comfort,comfort,mixed,0.11430407,mixed,0.0
+35736,Very Nice and meet my requirements,other,positive,general,other,other,other,positive,0.96011597,positive,0.4214636152117623
+32608,The bass is BOOMING and I love customizing the effects,sound,positive,sound,sound,sound,sound,positive,0.97614443,positive,0.6369499429264264
+27295,These are my first headphones that are more premium,other,mixed,price,price,other,other,positive,0.64783454,mixed,0.0
+38987,I shall upload photos soon,other,mixed,general,other,other,other,positive,0.50261873,mixed,0.0
+16935,Media is outstanding through these,sound,positive,other,other,other,other,positive,0.9304455,positive,0.6123724356957946
+2731,"I thought that maybe their wet hair might have been triggering the touch pads, and my head is shaved - so I decided to give them a try",other,mixed,controls,other,comfort,comfort,mixed,-0.13859026,mixed,0.0
+25200,"The two cord ""adapter free"" system is a brilliant idea and unique, haven't seen this on any other phones",build,positive,build,build,build,build,positive,0.9512828,positive,0.7963890709347511
+10405,They do the job,other,positive,general,other,other,other,mixed,0.2439527,mixed,0.0
+4641,These are so uncomfortable especially when you wear them for a long time,comfort,negative,comfort,comfort,comfort,comfort,negative,-0.8673556,negative,-0.38181916792267817
+3370,Good value for the money,price,positive,price,price,price,price,positive,0.8541908,positive,0.6485566468843293
+35596,"With that idea in mind, this is how I rate these headphones",other,mixed,sound,sound,other,other,positive,0.34418353,mixed,0.0
+39987,THIS is where the two headphones differ dramatically,other,mixed,controls,other,other,other,mixed,0.005274698,mixed,0.0
+37649,At present the earphones seem to be working great,other,positive,sound,sound,build,build,positive,0.92880636,positive,0.6248933269389457
+17091,"The first is when the earphones themselves begin to vibrate against your skin, and the second is when the music or sound starts to distort",sound,negative,comfort,comfort,sound,sound,negative,-0.31386438,negative,-0.318210996771242
+38162,Sticky cord and just okay sound,build,negative,sound,sound,build,build,mixed,-0.05076605,positive,0.22634795467253557
+36470,A lot of static on high volume,sound,negative,sound,sound,sound,sound,negative,-0.30903012,mixed,0.0
+6746,Got these for free when I pre-ordered the Nord N100 directly from Oneplus,other,mixed,general,other,other,other,positive,0.5816834,positive,0.5106070566382844
+33419,Maybe most decent earbuds will play clean and Clear when played low,sound,mixed,comfort,comfort,sound,sound,mixed,0.23918945,positive,0.7905694150420948
+31336,My husband is hard of hearing and that was the main reason for the purchase,other,mixed,sound,sound,other,other,negative,-0.48325115,negative,-0.10273309938750283
+6707,The sound quality is not as good as my Dizio wireless headphones,sound,negative,sound,sound,build,build,negative,-0.8449788,negative,-0.3412376512543242
+6743,Its a very good product,other,positive,general,other,other,other,positive,0.96632785,positive,0.44043357076016854
+39077,always wear them cutting grass to catch upon Howard Stern,other,mixed,other,other,comfort,comfort,mixed,0.08600603,negative,-0.12803687993289598
+471,I just received the new pair - in the correct color - and they sound and look great!,sound,positive,connectivity,other,connectivity,other,positive,0.9864148,positive,0.6248933269389457
+12898,this is the second pair that has broken on the right side in the same spot,build,negative,connectivity,other,build,build,negative,-0.40461293,negative,-0.4766576055745744
+4047,Even a simple texture change for each button would’ve been a major factor in resolving this issue. • The ear cups are not the best around,comfort,negative,controls,other,controls,other,negative,-0.8243694,negative,-0.19450940882083828
+9573,"I had it connected for less than 10 seconds, and it started beeping in my ear, letting me know that it needed to be charged",battery,negative,battery,battery,battery,battery,mixed,0.047321208,negative,-0.20228869496966945
+36244,They're also incredibly comfortable!,comfort,positive,comfort,comfort,comfort,comfort,positive,0.9769588,positive,0.5106070566382844
+22303,Everything is great,other,positive,price,price,other,other,positive,0.96694744,positive,0.6248933269389457
+24260,Do not purchase these,other,negative,general,other,other,other,negative,-0.81080145,mixed,0.0
+24927,I am very picky about audio headphones and these sound awesome,sound,positive,sound,sound,sound,sound,positive,0.9514753,positive,0.6248933269389457
+3654,Great sound quality,sound,positive,sound,sound,build,build,positive,0.93625945,positive,0.6248933269389457
+20516,I am extremely disappointed,other,negative,general,other,other,other,negative,-0.8722834,negative,-0.4766576055745744
+5845,I've also used them on a couple of airline trips,other,mixed,general,other,other,other,mixed,0.24653558,mixed,0.0
+35126,I wear hearing aids and do not use ear buds a lot,other,mixed,sound,sound,comfort,comfort,mixed,-0.081822805,mixed,0.0
+535,My son hasn't taken them off since Christmas!!,other,positive,general,other,other,other,mixed,0.11456832,mixed,0.0
+5741,does make it easier to find,other,positive,other,other,other,other,positive,0.39895087,positive,0.4214636152117623
+26010,However:. * The earphones are quite large and bulky. * The ear cushions are not all that soft and comfortable,comfort,negative,comfort,comfort,comfort,comfort,negative,-0.80028814,positive,0.5106070566382844
+31131,"According THe the police officer who interviewed me, the attacker rang the upstairs door bell, and when my neighbor answered the door the attacker forced his way in and stabbed the guy",other,negative,other,other,other,other,negative,-0.41341025,negative,-0.923147976982903
+22561,These earbuds are kind of the opposite: great for phone calls,other,positive,comfort,comfort,mic,other,positive,0.45390338,positive,0.8176235608718829
+6748,Very spacious sound,sound,positive,sound,sound,sound,sound,positive,0.9355413,mixed,0.0
+34203,I love these little earbuds,other,positive,comfort,comfort,other,other,positive,0.966451,positive,0.6369499429264264
+8185,Only thing I've found is sometimes they don't go loud enough,sound,negative,sound,sound,sound,sound,negative,-0.6323517,mixed,0.0
+16439,Amazing sound quality!!,sound,positive,sound,sound,build,build,positive,0.9755556,positive,0.5858817654461621
+40335,"Furthermore, the Backbeat pro is the coolest on my ears of any of the headphones I'm comparing",comfort,positive,sound,sound,comfort,comfort,positive,0.95918053,mixed,0.0
+13698,Earrings depends on the lock,other,mixed,other,other,other,other,mixed,0.0127626695,mixed,0.0
+36100,FOUND THAT THEY DO NOT FILTER OUT SURROUNDING SOUNDS,other,negative,noise_cancelling,other,sound,sound,negative,-0.822872,mixed,0.0
+33844,I said i would not try this brand again,other,negative,price,price,other,other,negative,-0.7903534,mixed,0.0
+16938,I just have one problem with it that the ear tips fall off very quickly and u can loose them very easy and there's no replacement to buy,build,negative,comfort,comfort,comfort,comfort,negative,-0.8837558,negative,-0.5106070566382844
+34091,Easy to use,other,positive,price,price,other,other,positive,0.7451871,positive,0.44043357076016854
+11929,I purchased these at the end of 2019 and have used them nearly daily for over 3 years,build,positive,build,build,other,other,positive,0.47113293,mixed,0.0
+36713,Son muy cómodos también!!!,comfort,positive,other,other,other,other,positive,0.47179642,mixed,0.0
+6047,My wife put the washed clothes into the dryer and turned it on and then noticed an earbud in the washer,other,mixed,comfort,comfort,other,other,mixed,0.03723952,mixed,0.0
+21007,"If this was a flaw in noise cancellation tech, and if there was a way to defeat it, I'm obvious",other,mixed,noise_cancelling,other,noise_cancelling,other,negative,-0.745108,negative,-0.4588314677411235
+39565,I used a Cowin E7 at least twice a week for almost two years,other,mixed,build,build,other,other,mixed,0.121241435,mixed,0.0
+20910,Very happy with the sound quality,sound,positive,sound,sound,build,build,positive,0.97500575,positive,0.5718850320700721
+30257,When I turn OFF my head phones,other,mixed,controls,other,comfort,comfort,mixed,0.028600432,mixed,0.0
+22279,I have 2 complaints,other,negative,build,build,other,other,negative,-0.67599607,negative,-0.401923825269382
+28413,"ANC is fabulous, of course",other,positive,sound,sound,noise_cancelling,other,positive,0.96191514,positive,0.5267415375673765
+6725,"Pros:. - Incredibly light (I don't feel them on my neck). - Great audio quality (including microphone). - Long battery life. - Inexpensive. - Easy to pair. - Incredibly comfortable, I wear these all day without noticing. - Supports warp charging (fast charging with the OnePlus phone plugs)",comfort,positive,price,price,battery,battery,positive,0.92341876,positive,0.9152773258948753
+8169,Buy it now!!,other,positive,shipping,shipping,other,other,positive,0.5790321,mixed,0.0
+26009,"After using these for a a few days, I have discovered that I like the sound quality:. both bass and high frequencies",sound,positive,sound,sound,sound,sound,positive,0.9315313,positive,0.3611575592573076
+27722,"The sound comes out warm, with slightly muddy bass and lacking mids/treble",sound,negative,sound,sound,sound,sound,mixed,-0.059807822,positive,0.22634795467253557
+24567,I can not get these to stay in my adult ears just setting at my desk,comfort,negative,comfort,comfort,comfort,comfort,negative,-0.7624185,mixed,0.0
+15546,the sound quality was great for 2 weeks and out of nowhere the sound in my right earbud sounded muffled or like it was turned all the way down,sound,negative,sound,sound,sound,sound,mixed,-0.19374603,positive,0.7649686210234002
+37304,THEY ARE COMFORTABLE,comfort,positive,comfort,comfort,comfort,comfort,positive,0.44746205,positive,0.5106070566382844
+5068,I had no idea they’d be such good quality,other,positive,general,other,build,build,positive,0.6286402,positive,0.1778575604636294
+31786,The sound quality of these does not compare to the 'old' sound quality,sound,negative,sound,sound,build,build,negative,-0.60203797,mixed,0.0
+32790,They have been fantastic ear buds,other,positive,comfort,comfort,comfort,comfort,positive,0.97087556,positive,0.5573704017131537
+10555,Bought for 7 year old with autism and works as expected,other,positive,general,other,other,other,positive,0.45645177,mixed,0.0
+6854,"Great fabric, not lint collecting, accidently ran them through the washer and they stopped working for a day. after they dried out they worked again perfectly fine!",build,positive,comfort,comfort,build,build,positive,0.8435613,positive,0.8481222655051033
+967,Gave it 3 stars because it was to big for my two year old,comfort,negative,general,other,other,other,mixed,0.12522829,mixed,0.0
+7863,"I had these for over 6 months and when there was an issue with the headband holding a charge, I contacted the support info included with them and I had already registered them for the free LIFETIME warranty",battery,mixed,comfort,comfort,battery,battery,mixed,0.071083166,positive,0.7184212081070996
+10183,"Sent email to vendor, no response",shipping,negative,shipping,shipping,other,other,negative,-0.563576,negative,-0.295958174200194
+40106,I use it at work where it drowns out the mechanical and pink noise (people talking sounds like they are whispering),other,positive,noise_cancelling,other,sound,sound,mixed,0.08331774,negative,-0.17785756046362947
+4024,it’s a 5.0,other,mixed,other,other,other,other,mixed,0.057758294,mixed,0.0
+4541,Only thing I liked is how light they are,comfort,mixed,general,other,comfort,comfort,positive,0.7444315,positive,0.4214636152117623
+24653,The price and the quality are excellent,price,positive,price,price,price,price,positive,0.9577862,positive,0.5718850320700721
+27229,"First you have to disable to talk to pause, then disable DSEE Extreme (Sony's music upscaling tech.) Honestly I didn't miss either of these features",other,mixed,controls,other,sound,sound,positive,0.31345972,positive,0.5336659758946113
+29176,Is my head too small for this headphones or does everybody else experience this?,comfort,negative,comfort,comfort,comfort,comfort,negative,-0.52901006,mixed,0.0
+35481,"he's satisfied, so I am, too",other,positive,general,other,other,other,positive,0.86567724,positive,0.4214636152117623
+40708,I charged them up when I first got them and used them about 2 or 3 times a week for about an hour at a time,battery,mixed,battery,battery,battery,battery,mixed,0.11044201,negative,-0.20228869496966945
+15084,The Buds+ app for iOS is very basic,other,negative,mic,other,other,other,negative,-0.8854363,mixed,0.0
+19241,"Sound quality is good, comfort is great, the range is incredible. can walk about 100ft from my phone and still gets good signal",sound,positive,sound,sound,connectivity,other,positive,0.9656513,positive,0.9081213751352623
+41314,"Sounds great, I definitely wish it had more volume",sound,mixed,sound,sound,sound,sound,positive,0.9748193,positive,0.8590641805916167
+13910,Such a waste,other,negative,other,other,other,other,negative,-0.74367434,negative,-0.4214636152117623
+39176,The microphone is too sensitive,other,negative,mic,other,mic,other,negative,-0.7144422,mixed,0.0
+22370,Anker customer service immediately contacted me and sent a replacement without hesitation,shipping,positive,general,other,shipping,shipping,positive,0.45070207,negative,-0.27321288529447424
+34575,They synced up easily to my phone the first time and I have not had any issues with them syncing yet,other,positive,connectivity,other,other,other,positive,0.86983794,positive,0.33995005182504245
+37020,They were perfect and just what we needed,other,positive,general,other,other,other,positive,0.9719266,positive,0.5718850320700721
+16936,The battery lasts all day,battery,positive,battery,battery,battery,battery,positive,0.54139763,mixed,0.0
+36921,Loved the cute colors and worked well for my kids!,other,positive,general,other,other,other,positive,0.9851358,positive,0.8401680504168059
+11781,I have 3 pairs of these now around the house,other,positive,connectivity,other,other,other,mixed,0.28832707,mixed,0.0
+36434,So reasonably priced that you aren't afraid to use them or drop them. which I have dropped them without any harm,price,positive,build,build,other,other,positive,0.462138,negative,-0.6808225270250103
+40132,I really like the Q20,other,positive,sound,sound,other,other,positive,0.9701234,positive,0.3611575592573076
+29792,"The fit and comfort is better, and the noise cancellation is also better",comfort,positive,noise_cancelling,other,noise_cancelling,other,positive,0.92492735,positive,0.8689430654232149
+39302,They are an excellent product,other,positive,general,other,other,other,positive,0.9733661,positive,0.5718850320700721
+6730,The battery is very good,battery,positive,battery,battery,battery,battery,positive,0.9608958,positive,0.44043357076016854
+25851,"Not right out of the box, mind you",other,mixed,build,build,shipping,shipping,mixed,-0.0566684,mixed,0.0
+20768,Doesn't come with charging cable!,shipping,negative,battery,battery,battery,battery,negative,-0.7086174,mixed,0.0
+6714,"the soundstage and WIDTH of the sound really is there, especially with well-recorded tracks",sound,positive,sound,sound,sound,sound,positive,0.79770786,positive,0.27321288529447424
+6740,I personally found it to be kind of finicky when connecting to a PC (like figuring out input and output sound),other,negative,sound,sound,sound,sound,negative,-0.6153722,positive,0.709560194985489
+15684,"The battery life thus far has been great, both on the buds and on the charging case",battery,positive,battery,battery,battery,battery,positive,0.98252785,positive,0.6248933269389457
+33802,At first these were a great reasonably priced option especially with so many phones no longer having a wired option,price,positive,connectivity,other,other,other,positive,0.64281976,positive,0.4404335707601686
+15812,"The sound with music is clear, crisp, and the right amount of bass for my tastes of rock music",sound,positive,sound,sound,sound,sound,positive,0.8386649,positive,0.38181916792267817
+26100,It is a great headset,other,positive,mic,other,other,other,positive,0.96619684,positive,0.6248933269389457
+34875,Very disappointed in the drop in quality,build,negative,price,price,build,build,negative,-0.8999132,negative,-0.6369499429264264
+2652,"After being dropped 3x, the quality is still good",build,positive,price,price,build,build,positive,0.49208528,positive,0.44043357076016854
+4917,"Cons - charging case is bulky (not very pocketable), does not really feel secure when running/walking, would always have to adjust with stock ear tips on, does not automatically connect to phone when the device is close by, unable to use as a mono headset w/o the right device beeping",build,negative,battery,battery,battery,battery,negative,-0.7134617,negative,-0.2584087909727581
+19537,I really love these,other,positive,general,other,other,other,positive,0.96879107,positive,0.6369499429264264
+15314,I'm not an apple fan,other,mixed,connectivity,other,other,other,negative,-0.31788826,negative,-0.24106230083836866
+24419,I actually washed one of them in the washing machine and after I charged them it still worked!,build,positive,comfort,comfort,battery,battery,positive,0.8455495,negative,-0.20228869496966945
+10724,they're useful to drown out most other distractions while working,other,positive,sound,sound,build,build,positive,0.6861619,negative,-0.42146361521176234
+25,My son is young so we were concerned with how the headphones would fit,comfort,mixed,comfort,comfort,comfort,comfort,mixed,0.085469924,positive,0.3611575592573076
+2068,"This updated new version, I have had many problems with and I have only had them 2 months",build,negative,controls,other,other,other,negative,-0.8593151,negative,-0.401923825269382
+10835,Don't buy these,other,negative,general,other,other,other,negative,-0.77838475,mixed,0.0
+13274,They totally surprised me with high quality sound and comfortable fit,sound,positive,sound,sound,comfort,comfort,positive,0.97383976,positive,0.7717372111011058
+20823,They work very good,other,positive,general,other,other,other,positive,0.9624349,positive,0.44043357076016854
+6305,These earbuds are awesome!,other,positive,comfort,comfort,other,other,positive,0.9825734,positive,0.6248933269389457
+14641,"But you get a 1 year warranty with purchase, and Anker's support team is really awesome",shipping,positive,general,other,other,other,positive,0.96789664,positive,0.7782533221506258
+16933,It has great volume and voice clarity,sound,positive,sound,sound,sound,sound,positive,0.9560457,positive,0.7782533221506258
+8333,Not sure if they aren’t charging or aren’t connecting,battery,negative,battery,battery,battery,battery,negative,-0.4473088,negative,-0.24106230083836866
+24512,May be ok if you just use it for phone calls,other,mixed,mic,other,mic,other,mixed,0.19621345,positive,0.295958174200194
+12015,I only get sound from one side,build,negative,sound,sound,sound,sound,mixed,-0.19532362,mixed,0.0
+22780,The battery life is insane!,battery,positive,battery,battery,battery,battery,positive,0.9335928,negative,-0.401923825269382
+13584,I actually went out and bought a pair of their Liberty Air 2 Pro earbuds about a week later instead of buying the pair of Beats that I had planned on buying,other,positive,comfort,comfort,connectivity,other,mixed,0.28925505,positive,0.5267415375673765
+217,They fit my 2 year old a little loose,comfort,mixed,comfort,comfort,comfort,comfort,mixed,0.02684249,positive,0.05157106231293966
+23984,If it is not a super quite room nobody understands me. - noise cancellation is only because of the plug not any technology,other,negative,noise_cancelling,other,noise_cancelling,other,negative,-0.6015923,negative,-0.4846662676841474
+29652,While I had not,other,mixed,other,other,other,other,mixed,-0.05185648,mixed,0.0
+32607,I have to experience this with TOZO,other,mixed,comfort,comfort,other,other,mixed,0.08115086,mixed,0.0
+5821,"I very much like the ability to use a single earbud (the right one) for occasions where I don't wish to be totally cut off from the sounds around me (phone, podcasts, etc)",other,positive,comfort,comfort,sound,sound,positive,0.7891579,positive,0.11338790087898329
+2598,Tap functions work a little too well,other,negative,controls,other,controls,other,mixed,-0.10012418,positive,0.27321288529447424
+32612,I HAD TO ORDER A PAIR OR THESE EARBUBS FOR MY WIFE AND MOTHER ALSO’,other,positive,comfort,comfort,connectivity,other,mixed,0.057656545,mixed,0.0
+23422,I gave these a three star,other,mixed,general,other,other,other,positive,0.74935323,mixed,0.0
+19678,"So, I wanted to give these a shot",other,mixed,other,other,other,other,positive,0.58965623,mixed,0.0
+33885,I love them so much I bought a pair for my wife and she uses them everyday for work and fun,other,positive,connectivity,other,connectivity,other,positive,0.9845872,positive,0.8176235608718829
+33995,They are great quality for a decent price,price,positive,price,price,price,price,positive,0.9605681,positive,0.6248933269389457
+9188,"It stinks, because the kids loved them!",other,mixed,general,other,other,other,negative,-0.80356055,positive,0.44043357076016854
+11874,We have had them for the weeks and cord is frayed showing wires,build,negative,build,build,build,build,negative,-0.6452678,mixed,0.0
+35977,I may experiment with trying to loosen the tightness,comfort,negative,other,other,other,other,mixed,0.039766226,mixed,0.0
+3219,I do wish the ear pieces were a little larger,comfort,negative,comfort,comfort,comfort,comfort,mixed,-0.07735498,positive,0.401923825269382
+21620,"These are the 4th ear buds that I have purchased, in my search to find something comfortable that I could use for Zoom all day",comfort,mixed,comfort,comfort,comfort,comfort,positive,0.7119949,positive,0.5106070566382844
+9928,It took me a while to switch over to using the Bluetooth,other,mixed,connectivity,other,connectivity,other,mixed,-0.0071130246,mixed,0.0
+30418,The Noise Cancelling feature blew me away the first time i heard it,other,positive,noise_cancelling,other,noise_cancelling,other,positive,0.76702607,negative,-0.20228869496966945
+16932,I mostly use buds and neckbands for calls,other,mixed,mic,other,mic,other,mixed,0.034968134,mixed,0.0
+1445,"Great bass sound, clear voice for zoom meetings, great battery life",sound,positive,sound,sound,sound,sound,positive,0.9664611,positive,0.8956646637405195
+11622,Just what I needed and they are perfect!,other,positive,general,other,other,other,positive,0.9799622,positive,0.5718850320700721
+36304,Worth the price,price,positive,price,price,price,price,positive,0.66399467,positive,0.22634795467253557
+39095,these worked out great!,other,positive,general,other,other,other,positive,0.97943044,positive,0.6248933269389457
+37368,they are still bad,other,negative,general,other,other,other,negative,-0.8743749,negative,-0.5423261445466404
+3024,"And that’s where it ends, folks",other,mixed,other,other,other,other,mixed,-0.29567304,mixed,0.0
+18881,A bit upsetting for what I need them for,other,negative,general,other,other,other,negative,-0.72795165,negative,-0.4766576055745744
+922,Really good and it doesn't tangle up like earbuds,build,positive,comfort,comfort,other,other,positive,0.9118889,positive,0.19986170422261224
+28982,"Is the creaking that bad?"" - YES",build,negative,other,other,other,other,negative,-0.35843915,negative,-0.20228869496966945
+3990,"Like others mentioned, not able to use for making phone calls, lot of echo, hence returning the product",other,negative,mic,other,mic,other,negative,-0.78160053,positive,0.3611575592573076
+8875,"Overall, a good purchase that I would buy again",other,positive,price,price,other,other,positive,0.9689806,positive,0.44043357076016854
+9800,I literally just got these today (6/21/19),other,mixed,general,other,other,other,mixed,0.19734655,mixed,0.0
+1526,"They won't stay in my ears, I have tried different covers that are provided,but I always have to keep adjusting them so they don't fall out",comfort,negative,comfort,comfort,comfort,comfort,negative,-0.6432588,mixed,0.0
+33965,I think this is a gray product to listen to music on or just about anything even if it’s just to cancel out noise,other,positive,noise_cancelling,other,noise_cancelling,other,negative,-0.6706336,negative,-0.25
+35152,haven't gotten into the pool or gym with them yet,other,mixed,comfort,comfort,other,other,mixed,-0.24570423,mixed,0.0
+37429,I wish they were a little smaller for my almost three year old,comfort,negative,comfort,comfort,other,other,mixed,-0.17561209,positive,0.401923825269382
+14496,They told me that ANC will work with aux on the Q35 or Q20,other,mixed,sound,sound,noise_cancelling,other,mixed,0.046206873,mixed,0.0
+25114,"After testing these headphones, I would have to say that I am very pleased with the sound quality and style of these budget headphones",sound,positive,sound,sound,build,build,positive,0.9774987,positive,0.44043357076016854
+10784,"These power up, pair, and connect and stay connected as you switch channels and services",other,positive,connectivity,other,connectivity,other,mixed,0.20004222,mixed,0.0
+35041,They work perfectly for my son,other,positive,general,other,other,other,positive,0.9667416,positive,0.6369499429264264
+20240,Son comodos y se escuchan bien,comfort,positive,other,other,other,other,mixed,0.06779626,mixed,0.0
+11346,Beat out the JBL for 1/2 the cost,price,positive,other,other,price,price,mixed,-0.05262033,mixed,0.0
+31901,Bought these for a cruise since my husband snores,other,mixed,comfort,comfort,other,other,mixed,-0.10407278,mixed,0.0
+17077,"I can hear music clearly while still being able to hear my surroundings while biking, hiking or running",sound,positive,sound,sound,sound,sound,positive,0.3138832,positive,0.401923825269382
+1380,So most definitely buying a new set,other,positive,general,other,other,other,positive,0.6476779,positive,0.401923825269382
+17485,TOP CON: The product didn’t come with the option to not buy the accompanying sports bag (the small white one),other,negative,price,price,other,other,negative,-0.32692876,positive,0.20228869496966945
+17767,Pricing is very reasonable,price,positive,price,price,other,other,positive,0.59407675,mixed,0.0
+12429,Well worth the money,price,positive,price,price,price,price,positive,0.9151119,positive,0.4588314677411235
+10678,"Until, i realized it deactivate the computer mic, therefore my son being in his zoom class, he couldn’t talk while using it, so we end up not using the product for the class",other,negative,mic,other,mic,other,negative,-0.6645631,mixed,0.0
+18498,Great headphones for relaxing and such,other,positive,sound,sound,other,other,positive,0.95948935,positive,0.8073979131219721
+18847,The quality of the sound was great,sound,positive,sound,sound,build,build,positive,0.971715,positive,0.6248933269389457
+2920,The noise cancellation is great,other,positive,noise_cancelling,other,noise_cancelling,other,positive,0.94602835,positive,0.6248933269389457
+746,they are good enough for school,other,mixed,general,other,other,other,positive,0.4176669,positive,0.44043357076016854
+37026,"Comfortable to wear, loud enough to use in the airplane",comfort,positive,sound,sound,comfort,comfort,positive,0.77326006,positive,0.5106070566382844
+16241,And…don’t be fooled….you don’t need a canal bud to get incredible sound,sound,positive,comfort,comfort,sound,sound,positive,0.73500746,negative,-0.38181916792267817
+32217,Get them now!!!,other,positive,general,other,other,other,positive,0.33532262,mixed,0.0
+37883,they sound good to me,sound,positive,sound,sound,sound,sound,positive,0.9294017,positive,0.44043357076016854

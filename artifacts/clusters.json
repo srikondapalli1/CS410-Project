@@ -1,0 +1,4878 @@
+[
+ {
+  "cluster": 0,
+  "aspect": "other",
+  "name_similarity": 0.199,
+  "size": 329,
+  "keywords": [
+   "que",
+   "el",
+   "la",
+   "se",
+   "muy",
+   "es",
+   "los",
+   "sonido"
+  ],
+  "examples": [
+   "Los compre para mis hijos que pudieran usarlos en sus tablets y nos resultaron perfectos",
+   "Muy buena calidad de sonido.dise\u00f1o lindisimo y lo m\u00e1s importante es que est\u00e1n hechos para durar",
+   "Son c\u00f3modos y se ven resistentes a los impactos",
+   "muy lindos, el material es suave para un ni\u00f1o, no tiene para regular el volumen pero no afecta",
+   "Los aud`ifonos resultaron muy buenos, son compactos (lo que se ve muy bonito para una ninia) y se adaptan a la laptop y celulares"
+  ]
+ },
+ {
+  "cluster": 1,
+  "aspect": "general",
+  "name_similarity": 0.361,
+  "size": 104,
+  "keywords": [
+   "anker",
+   "products",
+   "service",
+   "customer",
+   "support",
+   "replacement",
+   "ankers",
+   "post"
+  ],
+  "examples": [
+   "The \"ick\" factor was too much for me - so back to amazon they go",
+   "I am not rough with these at all and am very disappointed as I generally love all Anker products",
+   "I am hoping to get a hold of Anker to see about a replacement as they supposedly have a warranty",
+   "And if Anker wants me to review another good pair of theirs, I'm happy to do it",
+   "To be honest, I expected more from an Anker product. \u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0fOriginal Review\u2b07\ufe0f\u2b07\ufe0f\u2b07\ufe0f"
+  ]
+ },
+ {
+  "cluster": 2,
+  "aspect": "comfort",
+  "name_similarity": 0.366,
+  "size": 126,
+  "keywords": [
+   "tozo",
+   "earbuds",
+   "customer",
+   "contacted",
+   "service",
+   "wireless",
+   "windows",
+   "acquired"
+  ],
+  "examples": [
+   "I have been using the TOZO T12 Earbuds for almost 6 months",
+   "I contacted TOZO customer service and they were very responsive and helpful",
+   "I love Tozo earbuds",
+   "I tried over 10 different earbuds under $75 range and these Tozo T12 earbuds had the best quality as far as sound both for listening to music and for phone calls",
+   "The Tozo NC9 actually did a little better with sound for music"
+  ]
+ },
+ {
+  "cluster": 3,
+  "aspect": "price",
+  "name_similarity": 0.33,
+  "size": 63,
+  "keywords": [
+   "model",
+   "digital",
+   "larger",
+   "series",
+   "case",
+   "improvement",
+   "cart",
+   "hazy"
+  ],
+  "examples": [
+   "I purchased the T10s for my daughter a couple years ago and she loved hers so I bought the T12 for myself because I wanted the extra battery life and the digital battery level readout",
+   "Have the T10 and now T12 and I love them both",
+   "I have only purchased the T6 prior to the T12",
+   "I would recommend buying the T6 instead of these",
+   "The specs are almost like the T6 and T10"
+  ]
+ },
+ {
+  "cluster": 4,
+  "aspect": "price",
+  "name_similarity": 0.483,
+  "size": 101,
+  "keywords": [
+   "pros",
+   "cons",
+   "downside",
+   "downsides",
+   "advantages",
+   "pro",
+   "lightweight",
+   "battery"
+  ],
+  "examples": [
+   "have a major downside",
+   "The only downside would be with this product is the sound quality is average",
+   "Pros: great sound, touch control, clear calls, volume control, fits good",
+   "Pros - Great sound quality nice colorway",
+   "More cons than pros, in my opinion"
+  ]
+ },
+ {
+  "cluster": 5,
+  "aspect": "general",
+  "name_similarity": 0.381,
+  "size": 51,
+  "keywords": [
+   "pods",
+   "air",
+   "pod",
+   "airbuds",
+   "apple",
+   "compare",
+   "frustrated",
+   "refitting"
+  ],
+  "examples": [
+   "Extremely happy compared to my air pods which are 5 times more expensive and always fall out of my ears!",
+   "I needed a air-pod for m Android phone and this one met my expectations",
+   "Better than the air pods I purchased for about the same price",
+   "Better battery life than the air pods I had",
+   "These work well and fit better than many higher priced air pods"
+  ]
+ },
+ {
+  "cluster": 6,
+  "aspect": "sound",
+  "name_similarity": 0.393,
+  "size": 195,
+  "keywords": [
+   "airpods",
+   "airpod",
+   "apple",
+   "pro",
+   "pros",
+   "earpods",
+   "max",
+   "better"
+  ],
+  "examples": [
+   "Sound is crispy, comparable to AirPods Pro \ud83d\udc4c\ud83c\udffc",
+   "I was looking for something similar to my airpods that go with my work phone",
+   "I ordered these for my daughter for her birthday in lieu of Apple AirPods based off of my sisters recommendation",
+   "don't wanna spend the money for Airpods or Samsung Buds (exactly me before I bought my first pair of Tozos)",
+   "Compared to wired apple headphones or AirPods, these sound awful"
+  ]
+ },
+ {
+  "cluster": 7,
+  "aspect": "price",
+  "name_similarity": 0.509,
+  "size": 73,
+  "keywords": [
+   "pay",
+   "paid",
+   "paying",
+   "guess",
+   "adage",
+   "true",
+   "exactally",
+   "definitely"
+  ],
+  "examples": [
+   "But you get what you pay for",
+   "You get what you pay for",
+   "Get what you pay for I guess",
+   "You get what you get for",
+   "You get what you pay for and more"
+  ]
+ },
+ {
+  "cluster": 8,
+  "aspect": "build",
+  "name_similarity": 0.402,
+  "size": 74,
+  "keywords": [
+   "complaints",
+   "complain",
+   "complaint",
+   "complaining",
+   "far",
+   "complained",
+   "supervisor",
+   "bargaining"
+  ],
+  "examples": [
+   "Have no complaints, nor does my son",
+   "No complaints whatsoever",
+   "No complaints with them yet",
+   "They dont complain when they finish there online instruction",
+   "I haven't heard any complaints though"
+  ]
+ },
+ {
+  "cluster": 9,
+  "aspect": "general",
+  "name_similarity": 0.384,
+  "size": 56,
+  "keywords": [
+   "aftershokz",
+   "aftershockz",
+   "aftershocks",
+   "previous",
+   "aftershoks",
+   "apex",
+   "model",
+   "riding"
+  ],
+  "examples": [
+   "I LOVE my AfterShokz Aeropex",
+   "As a previous owner of the Aftershokz model that had broken and could not be fixed, I finally was able to purchase a new pair at the airport while traveling for work (which was actually the same place that I had purchased the Aftershokz at)",
+   "So, the store clerk had recommended the new Apex model and I didn't hesitate because of the expectations that I had with the Aftershokz model",
+   "it was nowhere near as good as what the Aftershokz model could produce",
+   "I ended up buying a new set of the Aftershokz instead because they put out sound way better than the Apex model"
+  ]
+ },
+ {
+  "cluster": 10,
+  "aspect": "comfort",
+  "name_similarity": 0.538,
+  "size": 53,
+  "keywords": [
+   "bone",
+   "conduction",
+   "conducting",
+   "conductive",
+   "aftershokz",
+   "interested",
+   "meaning",
+   "conductors"
+  ],
+  "examples": [
+   "The bone conduction makes everything sound great with no distortion due to my damaged ear drum",
+   "Improved sound and fit for me. wish there were more color options when I purchased.Anyone interested in AfterShoz Bone conduction headphones please give them a chance.At first I was not sure about bone conduction headphones because I had used over the ear headphones and in the ear for years.I now enjoy these more because of more freedom of hearing sounds",
+   "Nice sound for a bone conduction system",
+   "they were not true bone conductors and the sound was not very loud at all",
+   "Very little vibration or air flow (they actually conduct sound via the bone)"
+  ]
+ },
+ {
+  "cluster": 11,
+  "aspect": "general",
+  "name_similarity": 0.517,
+  "size": 178,
+  "keywords": [
+   "stars",
+   "star",
+   "rating",
+   "given",
+   "gave",
+   "giving",
+   "reason",
+   "docking"
+  ],
+  "examples": [
+   "They even give the product a 5 star rating",
+   "If I could give this less than one star I would",
+   "The cons that cost them two stars are:",
+   "I gave these 3 stars because they did not work well for me",
+   "That's why I'm troubled the seller tries to pressure buyers by offering warranty extensions and faster service to those who post 5-star reviews, undermining the integrity of the ratings"
+  ]
+ },
+ {
+  "cluster": 12,
+  "aspect": "general",
+  "name_similarity": 0.502,
+  "size": 64,
+  "keywords": [
+   "stars",
+   "star",
+   "giving",
+   "reason",
+   "rating",
+   "gave",
+   "rattle",
+   "advertised"
+  ],
+  "examples": [
+   "The reason I'm giving it 4 stars is because it doesn't fit my ears",
+   "My only reason for the 3-star rating is the headband is rather cheap feeling - when off of your head, the drivers tend to rattle around - I feel like a bit of better engineering could have avoided the cheap plastic toy rattle sound that they make when you're carrying them",
+   "I'm only giving it four stars, because they hurt my ears",
+   "Take one star off the head band too hard",
+   "So, I will also say I'd give them 6/5 stars if I could, because they come with a variety of ear size options"
+  ]
+ },
+ {
+  "cluster": 13,
+  "aspect": "general",
+  "name_similarity": 0.445,
+  "size": 224,
+  "keywords": [
+   "flight",
+   "plane",
+   "travel",
+   "airplane",
+   "flights",
+   "trip",
+   "trips",
+   "traveling"
+  ],
+  "examples": [
+   "After two plane rides we are happy with them and have the adjustability to continue to fit as he grows",
+   "Can use in the classroom, the car, your home!",
+   "My kids used these on road trips, which obviously don't occur very often",
+   "Great for my sanity on the airplane!!",
+   "I bought them for my 6 and 3 year old for our upcoming trip and it had to be the smoothest, stress-free plane ride I've had"
+  ]
+ },
+ {
+  "cluster": 14,
+  "aspect": "sound",
+  "name_similarity": 0.617,
+  "size": 82,
+  "keywords": [
+   "radio",
+   "fm",
+   "card",
+   "sd",
+   "slot",
+   "reception",
+   "bluetooth",
+   "feature"
+  ],
+  "examples": [
+   "then again it is Bluetooth most Bluetooth technology it's not up to par what's the best sound for an average price",
+   "And something that I wish it had is the \u201clost phone alert\u201d thing because that\u2019s the reason why I bought this due to I losing one of the earphones",
+   "Sound good, very little to no bluetooth audio delay",
+   "The sound quality is so good for Bluetooth!",
+   "But the speaker placement didn't work out either, the sound quality wasn't all that good, and then it seemed to have a terrible bluetooth connection"
+  ]
+ },
+ {
+  "cluster": 15,
+  "aspect": "price",
+  "name_similarity": 0.646,
+  "size": 47,
+  "keywords": [
+   "beat",
+   "price",
+   "unbeatable",
+   "em",
+   "um",
+   "fool",
+   "think",
+   "wise"
+  ],
+  "examples": [
+   "Can\u2019t beat it for the price",
+   "But, for the price, these cannot be beat!",
+   "For $40, these can't be beat",
+   "You really can't beat this for the price",
+   "Can't beat the price"
+  ]
+ },
+ {
+  "cluster": 16,
+  "aspect": "sound",
+  "name_similarity": 0.603,
+  "size": 102,
+  "keywords": [
+   "soundcore",
+   "anker",
+   "liberty",
+   "neo",
+   "products",
+   "speaker",
+   "life",
+   "confirmed"
+  ],
+  "examples": [
+   "I will never buy headphones from Anker again",
+   "The Soundcore has cool features",
+   "I have previously purchased Anker?soundcore products and have been nothing",
+   "Soundcore has done a nice job on the build quality of these headphones",
+   "Once we called Anker about the headphones breaking, their agent Justin immediately sent us a new pair, he didn't even require us to send the original back"
+  ]
+ },
+ {
+  "cluster": 17,
+  "aspect": "sound",
+  "name_similarity": 0.582,
+  "size": 75,
+  "keywords": [
+   "beats",
+   "studio",
+   "studios",
+   "dre",
+   "fitness",
+   "sons",
+   "pro",
+   "backbeat"
+  ],
+  "examples": [
+   "I\u2019ve tried beats earbuds and jbuds",
+   "I LOVE EVERYTHING about these and ive tried them all from Beats to Walmart brands",
+   "Sound as good as my sons beats!",
+   "My beats were absolutely amazing, I dropped them on the floor on the street and the left side stopped working",
+   "Just save for some JBL or BEATS cause these are not good at all"
+  ]
+ },
+ {
+  "cluster": 18,
+  "aspect": "sound",
+  "name_similarity": 0.482,
+  "size": 147,
+  "keywords": [
+   "anc",
+   "nc",
+   "anr",
+   "performance",
+   "sony",
+   "hiss",
+   "turning",
+   "budget"
+  ],
+  "examples": [
+   "I\u2019m ordering the NC9 Bc I like the a bit more Bass and Noise Cancellation",
+   "Not had much opportunity to play with the ANC",
+   "but I have noticed that the sound quality does diminish when the ANC is on",
+   "The ANC on these to me seem to be better than my Sony WH XB900N which cost twice as much",
+   "I could still hear the babies crying & a lot of noise with the NC on. the sound quality is also just MEH"
+  ]
+ },
+ {
+  "cluster": 19,
+  "aspect": "sound",
+  "name_similarity": 0.564,
+  "size": 383,
+  "keywords": [
+   "bose",
+   "qc",
+   "ii",
+   "sony",
+   "xm",
+   "products",
+   "app",
+   "beats"
+  ],
+  "examples": [
+   "I just returned a Bose QC35 to amazon because it was not worth the money",
+   "I\u2019m coming from everything Bose, so my standards are fairly high",
+   "I legitimately would have spent less money just buying a pair of Bose or something else actually nice",
+   "I bought this in the hopes that I could get great use out of it i owned the Bose version of these paid like 170 usd for those and they didn't last very long",
+   "The sound quality is decent, nothing like Bose or higher quality brands"
+  ]
+ },
+ {
+  "cluster": 20,
+  "aspect": "sound",
+  "name_similarity": 0.427,
+  "size": 66,
+  "keywords": [
+   "anker",
+   "comparing",
+   "version",
+   "pass",
+   "vs",
+   "significantly",
+   "eq",
+   "space"
+  ],
+  "examples": [
+   "How can that possibly pass QA?",
+   "I have both the new life p 3 and the new q30",
+   "I also might buy the next version (Space Q45) because they\u2019re just that good.\ud83c\udfa7",
+   "However, the Life Q30 is BT and that makes a very good alternative for everyday listening where I can walk around without the interference of wires",
+   "The Life Q30 also feels a lot lighter on the head for a pair that carries deep sound and clarity"
+  ]
+ },
+ {
+  "cluster": 21,
+  "aspect": "sound",
+  "name_similarity": 0.519,
+  "size": 100,
+  "keywords": [
+   "sony",
+   "mdr",
+   "wh",
+   "headphones",
+   "older",
+   "compared",
+   "headphone",
+   "jus"
+  ],
+  "examples": [
+   "Therein lies the rub.She suggested the headphones and I trust the SONY name and purchased them",
+   "These Sony Bluetooth headphones have just been great",
+   "This is my first time buying Sony wireless headphones",
+   "I was looking for reasonably priced headphones and I am a Sony fan",
+   "It\u2019s not up in Sony\u2019s expensive headphones"
+  ]
+ },
+ {
+  "cluster": 22,
+  "aspect": "build",
+  "name_similarity": 0.382,
+  "size": 70,
+  "keywords": [
+   "far",
+   "good",
+   "delivering",
+   "pretty",
+   "fabulous",
+   "guys",
+   "loving",
+   "alright"
+  ],
+  "examples": [
+   "So far, so good",
+   "So far so good",
+   "So far so good 2 was in",
+   "So far, I'm pretty happy",
+   "So far so good"
+  ]
+ },
+ {
+  "cluster": 23,
+  "aspect": "sound",
+  "name_similarity": 0.451,
+  "size": 225,
+  "keywords": [
+   "sony",
+   "wh",
+   "los",
+   "products",
+   "sonys",
+   "support",
+   "mejor",
+   "decided"
+  ],
+  "examples": [
+   "We had owner several brands and pairs over the years from Sony, JVC, JBL, Target brands, Walmart brands, etc. long story short these were purchased for our kids for daily use and they surpass all the fore-mentioned pairs in every way",
+   "Exactly what I was looking for and compared to competition like Sony or Skull Candy, best one for the price and more!",
+   "I decided to give these a try, after all it is Sony",
+   "Player is Sony Walkman, NW-A17",
+   "The sound quality is typical of any Sony product clear and with no distortion"
+  ]
+ },
+ {
+  "cluster": 24,
+  "aspect": "price",
+  "name_similarity": 0.351,
+  "size": 53,
+  "keywords": [
+   "discounted",
+   "detection",
+   "selling",
+   "save",
+   "profile",
+   "truly",
+   "outer",
+   "silence"
+  ],
+  "examples": [
+   "Looking at the measurements on rtings.com, they have a similar V shaped profile to that of the Sony XM4s",
+   "I would say it provides 80% of features/quality of Sony XM4s at one fourth the price",
+   "No point in $400 headphones with these unless your truly need to really distinguish between individuals sounds, then yes you may want to upgrades to XM4s",
+   "I watched a lot of reviews that compared this headphone to the sony XM4",
+   "All in all, I really do like the MX4's"
+  ]
+ },
+ {
+  "cluster": 25,
+  "aspect": "sound",
+  "name_similarity": 0.637,
+  "size": 78,
+  "keywords": [
+   "audiophile",
+   "audiophiles",
+   "means",
+   "snob",
+   "disclaimer",
+   "audio",
+   "picky",
+   "musician"
+  ],
+  "examples": [
+   "Not an audiophile",
+   "I'm not picky about sound",
+   "I do recommend this product if you are not an audiophile like some dudes call themselves \ud83e\udd28",
+   "I'm not an audiophile",
+   "If you are a dj or sound tech this is not for you"
+  ]
+ },
+ {
+  "cluster": 26,
+  "aspect": "sound",
+  "name_similarity": 0.559,
+  "size": 57,
+  "keywords": [
+   "highs",
+   "mids",
+   "lows",
+   "treble",
+   "mid",
+   "base",
+   "midrange",
+   "pronounced"
+  ],
+  "examples": [
+   "In my experience it only deadens mid and high",
+   "The highs and lows are so clear",
+   "the up range of treble is poor",
+   "I agree with those that said the mids and highs should be brought up to match the base",
+   "To summarize, the lows are soft, I felt you got to the most bang for your buck with any high range music, and sometimes the vocals get thinned out depending on the music"
+  ]
+ },
+ {
+  "cluster": 27,
+  "aspect": "sound",
+  "name_similarity": 0.768,
+  "size": 626,
+  "keywords": [
+   "bass",
+   "treble",
+   "deep",
+   "heavy",
+   "response",
+   "clear",
+   "highs",
+   "boost"
+  ],
+  "examples": [
+   "Good bass, pretty good sound and build quality",
+   "It captures a good range and has enough bass and treble where/when it matters",
+   "They have a much more solid bass hit than my old Galaxy buds",
+   "It has big bass, too much for casual podcast listening in my opinion",
+   "If they're too bass heavy for you, you can use your devices equalizer"
+  ]
+ },
+ {
+  "cluster": 28,
+  "aspect": "sound",
+  "name_similarity": 0.678,
+  "size": 159,
+  "keywords": [
+   "eq",
+   "equalizer",
+   "app",
+   "settings",
+   "frequency",
+   "presets",
+   "custom",
+   "tune"
+  ],
+  "examples": [
+   "Wide dynamic frequency range",
+   "An Ap to adjust the sound would be a nice addition",
+   "I really like the Tozo App that helps me adjust the sound settings",
+   "after changing my equalizer from the standard flat setting to a customized one, they sound awesome!",
+   "I even use an equalizer app while playing songs to enhance sound, you feel everything"
+  ]
+ },
+ {
+  "cluster": 29,
+  "aspect": "sound",
+  "name_similarity": 0.475,
+  "size": 53,
+  "keywords": [
+   "gaming",
+   "game",
+   "changer",
+   "games",
+   "video",
+   "movies",
+   "controllers",
+   "players"
+  ],
+  "examples": [
+   "He only wishes they covered his ears more, like his gaming headset",
+   "This headband was a game changer",
+   "It's not as good as my gaming headphones",
+   "I would not use those for gaming or ASMR stuff since the speakers are not the same quality as something like skullcanfy",
+   "These headphones are a game changer!"
+  ]
+ },
+ {
+  "cluster": 30,
+  "aspect": "price",
+  "name_similarity": 0.468,
+  "size": 87,
+  "keywords": [
+   "easy",
+   "use",
+   "ease",
+   "simple",
+   "functions",
+   "follow",
+   "user",
+   "handy"
+  ],
+  "examples": [
+   "Easy for him to put on and noise control is also good",
+   "Easy for kids to use, good quality",
+   "Very easy to use and great sound",
+   "And they are easy to use and come with easy to follow instructions",
+   "So easy to use!"
+  ]
+ },
+ {
+  "cluster": 31,
+  "aspect": "shipping",
+  "name_similarity": 0.36,
+  "size": 108,
+  "keywords": [
+   "instructions",
+   "manual",
+   "instruction",
+   "read",
+   "setup",
+   "directions",
+   "booklet",
+   "easy"
+  ],
+  "examples": [
+   "haven't found a way to use it",
+   "Anyone can help or guide ??",
+   "Set up was quick and easy",
+   "Took less than 2 minutes to set up and use",
+   "Didn't even read instructions"
+  ]
+ },
+ {
+  "cluster": 32,
+  "aspect": "general",
+  "name_similarity": 0.565,
+  "size": 128,
+  "keywords": [
+   "design",
+   "sleek",
+   "looks",
+   "look",
+   "cute",
+   "nice",
+   "style",
+   "beautiful"
+  ],
+  "examples": [
+   "Very lovely and of good quality",
+   "Very well made and pretty",
+   "Looks very nice",
+   "Super cute and comfy",
+   "Also, I like the all black design"
+  ]
+ },
+ {
+  "cluster": 33,
+  "aspect": "general",
+  "name_similarity": 0.48,
+  "size": 267,
+  "keywords": [
+   "color",
+   "colors",
+   "pink",
+   "gold",
+   "rose",
+   "blue",
+   "red",
+   "black"
+  ],
+  "examples": [
+   "Ordered a pink pair for my daughter in 2nd grade & blue for my son in 4th grade for school",
+   "Love the fun colors!",
+   "The colors are vibrant and as pictured",
+   "The colors are great!",
+   "My daughter loved the color!"
+  ]
+ },
+ {
+  "cluster": 34,
+  "aspect": "general",
+  "name_similarity": 0.416,
+  "size": 98,
+  "keywords": [
+   "fold",
+   "folding",
+   "nicely",
+   "storage",
+   "swivel",
+   "folds",
+   "compact",
+   "foldable"
+  ],
+  "examples": [
+   "I like that you can roll it up to fit in any small bag and volume can be adjusted",
+   "Foldable and he says they are super comfortable",
+   "I also LOVE that these fold up, for easy storage and transport!",
+   "And conveniently folds up for storage",
+   "I also love the fact that they are foldable and they seem to be pretty durable"
+  ]
+ },
+ {
+  "cluster": 35,
+  "aspect": "comfort",
+  "name_similarity": 0.424,
+  "size": 131,
+  "keywords": [
+   "waterproof",
+   "shower",
+   "water",
+   "resistant",
+   "rain",
+   "proof",
+   "waterproofing",
+   "resistance"
+  ],
+  "examples": [
+   "Water proof is a excellent extra",
+   "I like that these are waterproof and a fraction of the cost",
+   "I'm not sure I need them to be waterproof",
+   "Everything was amazing I was listening to music at work and in the shower so waterproof is amazing",
+   "it's a bit too big and feels loose when I shower with these"
+  ]
+ },
+ {
+  "cluster": 36,
+  "aspect": "comfort",
+  "name_similarity": 0.536,
+  "size": 49,
+  "keywords": [
+   "sweat",
+   "sweating",
+   "sessions",
+   "ip",
+   "presence",
+   "sweaty",
+   "breathable",
+   "moisture"
+  ],
+  "examples": [
+   "cause them to sweat A LOT",
+   "they sweat profusely while wearing them",
+   "For running in heavy rain, or in hot weather with a lot of perspiration, inadvertent control activation becomes a real problem",
+   "My uses include lounging, studying & working out. \u2022 Comfy cushioned leatherette covers (not too worried about them peeling with sweat build up)",
+   "But regardless of the Ip rating, it did well with sweat during my runs"
+  ]
+ },
+ {
+  "cluster": 37,
+  "aspect": "build",
+  "name_similarity": 0.5,
+  "size": 81,
+  "keywords": [
+   "dropped",
+   "drop",
+   "throw",
+   "water",
+   "drops",
+   "backpack",
+   "times",
+   "cut"
+  ],
+  "examples": [
+   "Fortunately I was able to catch them before they dropped to the ground",
+   "their not deep fryer proof as I dropped one in",
+   "I dropped one in the toilet and wasn't going to fish it out!",
+   "this time I lost the last one when I was drilling a shallow water well, at 30 ft deep - I hit water at 14 ft",
+   "I've had zero drops or even stutter"
+  ]
+ },
+ {
+  "cluster": 38,
+  "aspect": "comfort",
+  "name_similarity": 0.36,
+  "size": 52,
+  "keywords": [
+   "washer",
+   "dryer",
+   "washed",
+   "wash",
+   "went",
+   "washing",
+   "accidentally",
+   "pants"
+  ],
+  "examples": [
+   "And if they go thru the wash in my pockets, they SHOULD survive",
+   "(yes I did write 2 great reviews on those because I ran one through the washer and dryer on accident and it still worked like a gem) I thought these would be even better",
+   "They dried off fairly easily",
+   "But what REALLY did me in was not only did I drop them in a river once that took me ten minutes to fish out",
+   "I wipe them off with a damp paper towel now and then to get makeup, light dirt off"
+  ]
+ },
+ {
+  "cluster": 39,
+  "aspect": "controls",
+  "name_similarity": 0.595,
+  "size": 215,
+  "keywords": [
+   "turn",
+   "feature",
+   "shut",
+   "power",
+   "app",
+   "auto",
+   "settings",
+   "setting"
+  ],
+  "examples": [
+   "when I have them turn it down they can",
+   "you can adjust that easily",
+   "that is better than having to pull my phone out of my pocket for each adjustment",
+   "Off on off on",
+   "Not only did I think it wouldn't turn on, it did"
+  ]
+ },
+ {
+  "cluster": 40,
+  "aspect": "controls",
+  "name_similarity": 0.802,
+  "size": 299,
+  "keywords": [
+   "touch",
+   "controls",
+   "buttons",
+   "sensitive",
+   "button",
+   "press",
+   "tap",
+   "sensor"
+  ],
+  "examples": [
+   "adjusting them is a real pain because of the touch controls which are very sensitive",
+   "Touch controls are super light and responsive",
+   "I like the voice and beeps when tap controls are used",
+   "Touch button are very sensitive",
+   "Mine developed a problem some 5 month in - the touch buttons would automatically be triggered without touching"
+  ]
+ },
+ {
+  "cluster": 41,
+  "aspect": "build",
+  "name_similarity": 0.375,
+  "size": 71,
+  "keywords": [
+   "samsung",
+   "serial",
+   "products",
+   "warranty",
+   "repair",
+   "shame",
+   "number",
+   "software"
+  ],
+  "examples": [
+   "Sold by: Zihnic Serial Numbers: AZ:AJFRENNS1NF6FFCREMFREDXCRY\" to use with a new smart LG TV",
+   "I finally decided to reach out to Samsung, and NEVER heard back from them!",
+   "This shouldn't happen with a supposed quality product with the Samsung name attached!",
+   "I have had many Samsung products in the past (TV's Chromebooks, Phones, etc)",
+   "Hopefully Samsung works out the connectivity issues"
+  ]
+ },
+ {
+  "cluster": 42,
+  "aspect": "price",
+  "name_similarity": 0.512,
+  "size": 57,
+  "keywords": [
+   "build",
+   "construction",
+   "quality",
+   "robust",
+   "packaging",
+   "dropping",
+   "materials",
+   "poor"
+  ],
+  "examples": [
+   "The build quality is really nice and they seem quite durable",
+   "I was very impressed by both the build quality as well as the packaging",
+   "High quality build and packaging",
+   "Yet, I think that build quality is great, the sound picture is very good",
+   "Robust\u2014puts up with rough treatment\u2014dropping, twisting etc"
+  ]
+ },
+ {
+  "cluster": 43,
+  "aspect": "general",
+  "name_similarity": 0.636,
+  "size": 61,
+  "keywords": [
+   "buy",
+   "wouldn",
+   "definitely",
+   "hesitate",
+   "order",
+   "suckers",
+   "heartbeat",
+   "purchasing"
+  ],
+  "examples": [
+   "For the lower price I think they're a decent product and would purchase again",
+   "I would definitely buy these again!!",
+   "I was wrong and I actually wish I would have saved my money and ordered the others again",
+   "Other than that they are perfect and I\u2019d buy them again",
+   "I would order more in a heartbeat"
+  ]
+ },
+ {
+  "cluster": 44,
+  "aspect": "shipping",
+  "name_similarity": 0.541,
+  "size": 144,
+  "keywords": [
+   "buy",
+   "purchase",
+   "definitely",
+   "order",
+   "def",
+   "buying",
+   "repurchase",
+   "recommend"
+  ],
+  "examples": [
+   "Would purchase again and recommend",
+   "10/10 would buy again",
+   "Would buy again!",
+   "I would definitely order from this company again",
+   "Would buy again if needed"
+  ]
+ },
+ {
+  "cluster": 45,
+  "aspect": "general",
+  "name_similarity": 0.56,
+  "size": 94,
+  "keywords": [
+   "loves",
+   "uses",
+   "likes",
+   "wears",
+   "loved",
+   "said",
+   "roblox",
+   "commentary"
+  ],
+  "examples": [
+   "He loves these and they are durable and work fantasticly",
+   "He loved them!",
+   "He loves it",
+   "He loves them and I do too",
+   "He loves them"
+  ]
+ },
+ {
+  "cluster": 46,
+  "aspect": "general",
+  "name_similarity": 0.487,
+  "size": 162,
+  "keywords": [
+   "set",
+   "sets",
+   "second",
+   "new",
+   "bought",
+   "purchased",
+   "replacement",
+   "sent"
+  ],
+  "examples": [
+   "I gifted them and bought a different brand",
+   "I have had 2 sets that have lasted over a year that are used very regularly",
+   "I purchased two sets for my grandchildren",
+   "So most definitely buying a new set",
+   "lost one and they sent me another set"
+  ]
+ },
+ {
+  "cluster": 47,
+  "aspect": "build",
+  "name_similarity": 0.665,
+  "size": 119,
+  "keywords": [
+   "durable",
+   "durability",
+   "held",
+   "sturdy",
+   "rough",
+   "kids",
+   "daily",
+   "hold"
+  ],
+  "examples": [
+   "I can't rate durability because she's only had them for a little bit",
+   "so far these have held up and are very sturdy",
+   "These are pretty durable and work well as long as the cold can use them properly",
+   "Durable, colorful and well made!",
+   "Super durable and my son loves them"
+  ]
+ },
+ {
+  "cluster": 48,
+  "aspect": "comfort",
+  "name_similarity": 0.762,
+  "size": 371,
+  "keywords": [
+   "head",
+   "helmet",
+   "heads",
+   "tight",
+   "big",
+   "fit",
+   "small",
+   "hat"
+  ],
+  "examples": [
+   "I haven't put them on my own head yet",
+   "They are a little big on my three year old, even on the smallest setting they fit below her ears",
+   "Got these for my daughter for school, shes very small and these fit just perfectly on her head",
+   "amazing quality and bright color and fitted my 6 year old big head!",
+   "They fit his head great and are easy for him to use"
+  ]
+ },
+ {
+  "cluster": 49,
+  "aspect": "sound",
+  "name_similarity": 0.69,
+  "size": 197,
+  "keywords": [
+   "battery",
+   "life",
+   "lasts",
+   "long",
+   "sound",
+   "quality",
+   "good",
+   "charge"
+  ],
+  "examples": [
+   "Overall I would rate this product high on quality of sound, battery life and durability",
+   "Good sound quality and batteries last long hehe needing a charge",
+   "The sound and the battery life is excellent",
+   "But over all great sound and battery life is good",
+   "Sound quality is amazing with a great battery life"
+  ]
+ },
+ {
+  "cluster": 50,
+  "aspect": "sound",
+  "name_similarity": 0.599,
+  "size": 112,
+  "keywords": [
+   "battery",
+   "life",
+   "charge",
+   "lasts",
+   "sound",
+   "great",
+   "long",
+   "time"
+  ],
+  "examples": [
+   "again the base is a little better my biggest complaint just like my $25 pair I had was they fall out I will say battery life is pretty good would I buy this pair again maybe what I recommend them to you yes if you were looking to spend $200 I definitely would tell you to buy these first",
+   "Great sound quality . haven\u2019t used them a long enough stretch to know the battery life",
+   "They\u2019re reliable and have great battery life and range",
+   "They sound great and come charged and with different earbuds sizes",
+   "When these are working, they do sound pretty good and the batter life has been good"
+  ]
+ },
+ {
+  "cluster": 51,
+  "aspect": "general",
+  "name_similarity": 0.545,
+  "size": 62,
+  "keywords": [
+   "love",
+   "loved",
+   "greet",
+   "babe",
+   "like",
+   "bf",
+   "nonetheless",
+   "dozen"
+  ],
+  "examples": [
+   "It\u2019s amazing my bf loves it",
+   "I LOVE IT :) GREET",
+   "I like that",
+   "I like it",
+   "I love it!!"
+  ]
+ },
+ {
+  "cluster": 52,
+  "aspect": "build",
+  "name_similarity": 0.533,
+  "size": 74,
+  "keywords": [
+   "model",
+   "new",
+   "brand",
+   "models",
+   "older",
+   "newer",
+   "previous",
+   "earlier"
+  ],
+  "examples": [
+   "They look brand new still after use at school for two straight years",
+   "Would not reorder this brand, his previous ones worked solidly for several years",
+   "I prefer older versions of this product!",
+   "I\u2019ve bought every new version of this product every time they improve it!!!!",
+   "I may check out their other model with the \u201cdrop down\u201d design"
+  ]
+ },
+ {
+  "cluster": 53,
+  "aspect": "sound",
+  "name_similarity": 0.721,
+  "size": 338,
+  "keywords": [
+   "comfortable",
+   "comfort",
+   "fit",
+   "fits",
+   "sound",
+   "great",
+   "comfy",
+   "quality"
+  ],
+  "examples": [
+   "good sound.as an adult, i fit it pretty good. not cheaply made at all. durable for abuse from my kids",
+   "Comfortable, great fit, love the chord and super fast shipping THANK YOU!",
+   "Good sound quality, and I love the foldable design and the braided cable that resists crimping and fraying",
+   "comfort and sound quality",
+   "Adjustable. and Solid sound quality"
+  ]
+ },
+ {
+  "cluster": 54,
+  "aspect": "comfort",
+  "name_similarity": 0.653,
+  "size": 270,
+  "keywords": [
+   "comfortable",
+   "wear",
+   "lightweight",
+   "light",
+   "comfort",
+   "weight",
+   "comfy",
+   "sleep"
+  ],
+  "examples": [
+   "Very well padded and a nice color",
+   "Flexible, comfortable, and makes riding with his movies on much more bearable (quiet!)",
+   "Look great, comfortable, and inexpensive",
+   "Comfortable, great for school for kids, durable",
+   "It is very comfortable"
+  ]
+ },
+ {
+  "cluster": 55,
+  "aspect": "sound",
+  "name_similarity": 0.557,
+  "size": 71,
+  "keywords": [
+   "delay",
+   "latency",
+   "lag",
+   "aptx",
+   "watching",
+   "sync",
+   "video",
+   "codec"
+  ],
+  "examples": [
+   "I get clear sound to the earpieces wherever I carry my phone on me or nearby up to 30-40ft",
+   "the left and right channels are out of sync",
+   "The only problem that I have noticed sometimes is a small delay in the sound",
+   "Recently, they have started cutting out when my phone moves while in use",
+   "The only thing I don't like is that, when I move my phone from my hand to my pocket, the connection glitches for about 5 minutes"
+  ]
+ },
+ {
+  "cluster": 56,
+  "aspect": "comfort",
+  "name_similarity": 0.567,
+  "size": 192,
+  "keywords": [
+   "fall",
+   "stay",
+   "falling",
+   "place",
+   "slip",
+   "slide",
+   "fallen",
+   "easily"
+  ],
+  "examples": [
+   "They slip down a bit",
+   "They don\u2019t slide around",
+   "They tend to be very rough with things",
+   "I also had trouble with them falling out",
+   "But they should not just pop out when I'm talking, which these have done several times"
+  ]
+ },
+ {
+  "cluster": 57,
+  "aspect": "general",
+  "name_similarity": 0.568,
+  "size": 137,
+  "keywords": [
+   "recommend",
+   "definitely",
+   "highly",
+   "suggest",
+   "friend",
+   "waste",
+   "recommended",
+   "friends"
+  ],
+  "examples": [
+   "I highly recommend",
+   "Would not recommend",
+   "I would definitely recommend!",
+   "Will definitely recommend to friends and family",
+   "I do highly recommend!"
+  ]
+ },
+ {
+  "cluster": 58,
+  "aspect": "general",
+  "name_similarity": 0.512,
+  "size": 146,
+  "keywords": [
+   "loves",
+   "school",
+   "uses",
+   "home",
+   "asked",
+   "ones",
+   "loved",
+   "pair"
+  ],
+  "examples": [
+   "She is happy and they work well",
+   "She\u2019s 2 1/2 and loves these",
+   "Update: we still have these and she\u2019s still using them",
+   "The first pair I bought for her to use at school. after using them all school year without any issues I bought another pair for home",
+   "She loves them!"
+  ]
+ },
+ {
+  "cluster": 59,
+  "aspect": "connectivity",
+  "name_similarity": 0.533,
+  "size": 602,
+  "keywords": [
+   "pair",
+   "second",
+   "pairs",
+   "new",
+   "bought",
+   "lost",
+   "buying",
+   "replacement"
+  ],
+  "examples": [
+   "The second pair had the same issue",
+   "This is a second pair we bought",
+   "I actually bought a second pair for my daughter",
+   "I lost my pair and used these in a pinch AND THEY WERE GREAT",
+   "I plan on purchasing another pair"
+  ]
+ },
+ {
+  "cluster": 60,
+  "aspect": "comfort",
+  "name_similarity": 0.524,
+  "size": 291,
+  "keywords": [
+   "gym",
+   "running",
+   "exercising",
+   "workout",
+   "working",
+   "exercise",
+   "jogging",
+   "walking"
+  ],
+  "examples": [
+   "Working out great for my son!",
+   "when i work out @ gym",
+   "I\u2019m not a running person",
+   "The first day I used them while exercising I was quickly disappointed",
+   "Left them on a machine at the gym and move all around the gym for an hour or so until I finally realized I laft the phone"
+  ]
+ },
+ {
+  "cluster": 61,
+  "aspect": "comfort",
+  "name_similarity": 0.619,
+  "size": 68,
+  "keywords": [
+   "running",
+   "falling",
+   "walking",
+   "run",
+   "treadmill",
+   "fall",
+   "elliptical",
+   "jumping"
+  ],
+  "examples": [
+   "She uses them on the treadmill, elliptical and exercise bike and has had not problems with them slipping",
+   "I question how well they would remain in place during vigorous activity/sports",
+   "I did experience some issues with the sound going up or pausing at least once or twice each time I used them during my 5-mile jogs",
+   "for the sake of testing it out I went for a jog and they just kept falling",
+   "My first exercise experience was walking around the track with them in and they constantly were in and our breaking up my music"
+  ]
+ },
+ {
+  "cluster": 62,
+  "aspect": "sound",
+  "name_similarity": 0.808,
+  "size": 118,
+  "keywords": [
+   "quality",
+   "sound",
+   "great",
+   "good",
+   "fantastic",
+   "excellent",
+   "awesome",
+   "preatty"
+  ],
+  "examples": [
+   "Good quality sound",
+   "Awesome sound and quality",
+   "Good quality and sound",
+   "great sound quality",
+   "Good sound quality"
+  ]
+ },
+ {
+  "cluster": 63,
+  "aspect": "comfort",
+  "name_similarity": 0.662,
+  "size": 212,
+  "keywords": [
+   "headband",
+   "band",
+   "mask",
+   "sleep",
+   "plastic",
+   "sleeping",
+   "eye",
+   "head"
+  ],
+  "examples": [
+   "As you can see in the provided photo there is a popped stitch on the headband",
+   "There\u2019s no padding on the headphone band",
+   "Regardless of the band it\u2019s still very comfortable",
+   "The second lasted nearly 2 years then the plastid of the headband broke in one day in no less than 4 places",
+   "The head band is hard plastic with no cushion, and seemed to press on the top of my head, even with adjustment"
+  ]
+ },
+ {
+  "cluster": 64,
+  "aspect": "comfort",
+  "name_similarity": 0.515,
+  "size": 117,
+  "keywords": [
+   "size",
+   "smaller",
+   "adjustable",
+   "big",
+   "small",
+   "bigger",
+   "wish",
+   "adjusted"
+  ],
+  "examples": [
+   "the size adjustment doesn't stay up well",
+   "But they aren't that small",
+   "wish they adjusted to be even smaller",
+   "I liked that they were adjustable and worked great for school and home for reading books",
+   "Comfort, the larger size pieces are too big and if you use the smaller, you risk them falling out"
+  ]
+ },
+ {
+  "cluster": 65,
+  "aspect": "sound",
+  "name_similarity": 0.613,
+  "size": 204,
+  "keywords": [
+   "comfortable",
+   "comfy",
+   "sound",
+   "wear",
+   "super",
+   "pretty",
+   "great",
+   "quality"
+  ],
+  "examples": [
+   "I only rated them a four because I\u2019m not continuously wearing them so I can\u2019t gice an opinion on comfort and sound",
+   "My son had to stretch it out flat to get consistent sound so I will be buying another pair",
+   "He loves them & they are quite comfortable & the sound is great!",
+   "They are comfortable and sound quality is good",
+   "They are comfy for my 8 y/o & the sound quality is great!"
+  ]
+ },
+ {
+  "cluster": 66,
+  "aspect": "connectivity",
+  "name_similarity": 0.484,
+  "size": 75,
+  "keywords": [
+   "wireless",
+   "wired",
+   "wirelessly",
+   "convenience",
+   "truly",
+   "tethered",
+   "true",
+   "option"
+  ],
+  "examples": [
+   "The wireless feature is the best part about them",
+   "Great value and truly wireless",
+   "truly wireless and easy to use",
+   "Truly wireless, amazing quality and sound",
+   "the wire was getting obnoxious for him these past two years so we decided it was time to look at wireless options"
+  ]
+ },
+ {
+  "cluster": 67,
+  "aspect": "sound",
+  "name_similarity": 0.795,
+  "size": 264,
+  "keywords": [
+   "sounds",
+   "sound",
+   "good",
+   "great",
+   "wonderful",
+   "amazing",
+   "fantastic",
+   "nice"
+  ],
+  "examples": [
+   "The sound is awesome",
+   "I love it , its nice to be on a road trip and be able to listen to the radio without the sound from the movie or games and vice versa for my son",
+   "The sound level is also very kid friendly",
+   "Sound is great!",
+   "Sound is good"
+  ]
+ },
+ {
+  "cluster": 68,
+  "aspect": "comfort",
+  "name_similarity": 0.62,
+  "size": 116,
+  "keywords": [
+   "fit",
+   "snug",
+   "perfectly",
+   "comfortably",
+   "perfect",
+   "covers",
+   "look",
+   "tight"
+  ],
+  "examples": [
+   "I'm an average sized woman and they fit me ok on the smallest sizing",
+   "they love theirs and they said they fit great",
+   "they still fit)",
+   "However, these fit well with wiggle room and they're very soft and comfortable",
+   "They fit well"
+  ]
+ },
+ {
+  "cluster": 69,
+  "aspect": "comfort",
+  "name_similarity": 0.602,
+  "size": 99,
+  "keywords": [
+   "fit",
+   "fits",
+   "tight",
+   "loose",
+   "perfect",
+   "tips",
+   "snug",
+   "adjustable"
+  ],
+  "examples": [
+   "Fit nicely, and comfortably",
+   "Fit well, adjustable, durable, cute colors, don't tangle, fold up for storage",
+   "Great quality and a great fit!",
+   "It actually fit me better",
+   "Super cute and the fit is good and comfy"
+  ]
+ },
+ {
+  "cluster": 70,
+  "aspect": "connectivity",
+  "name_similarity": 0.361,
+  "size": 59,
+  "keywords": [
+   "tablet",
+   "ipad",
+   "school",
+   "chromebook",
+   "chrome",
+   "ipads",
+   "son",
+   "videos"
+  ],
+  "examples": [
+   "My daughter uses these at school and at home with her Chromebook",
+   "She used it with a classroom iPad and it worked well through the whole school year with no issues I would recommend this product",
+   "I bought these headphones for my two year old nephew so you would listen to his tablet in piece",
+   "He used them for school assignments with his chrome book",
+   "I bought these for my kids to use on their ipads for school work"
+  ]
+ },
+ {
+  "cluster": 71,
+  "aspect": "sound",
+  "name_similarity": 0.878,
+  "size": 191,
+  "keywords": [
+   "clear",
+   "crisp",
+   "clarity",
+   "crystal",
+   "muffled",
+   "sounds",
+   "flat",
+   "sound"
+  ],
+  "examples": [
+   "I was really surprised at how clear they were",
+   "I would argue that the muffled quality of the sound IS very noticeable",
+   "The clarity of sound is nothing short of amazing",
+   "Sounds clear, love them",
+   "Pretty crisp speakers"
+  ]
+ },
+ {
+  "cluster": 72,
+  "aspect": "comfort",
+  "name_similarity": 0.331,
+  "size": 65,
+  "keywords": [
+   "bud",
+   "left",
+   "right",
+   "individually",
+   "housing",
+   "sizes",
+   "mono",
+   "causes"
+  ],
+  "examples": [
+   "Able to utilize either bud individually which is great",
+   "Just tap or hold your finger to the bud to control it",
+   "The left bud currently won't charge and I've followed the instructions on TOZO's website for my exact T12 model to reset them",
+   "Had mine for about 8 months and thought they were ok for the price until the right bud fell out of my pocket down three feet onto pavement and completely stopped working",
+   "I love the way these look and feel and I especially like the various air bud sizes"
+  ]
+ },
+ {
+  "cluster": 73,
+  "aspect": "sound",
+  "name_similarity": 0.795,
+  "size": 353,
+  "keywords": [
+   "price",
+   "sound",
+   "quality",
+   "good",
+   "great",
+   "range",
+   "color",
+   "pay"
+  ],
+  "examples": [
+   "This product bought it for my daughter and she has loved it, it has a beautiful design and the sound is quite good",
+   "Durable and great sound quality for what he needs",
+   "Has quite a good sound for the money it cost",
+   "Good sound quality and super light weight",
+   "Very happy with the quality, value, and sound quality"
+  ]
+ },
+ {
+  "cluster": 74,
+  "aspect": "sound",
+  "name_similarity": 0.601,
+  "size": 88,
+  "keywords": [
+   "speaker",
+   "left",
+   "speakers",
+   "right",
+   "quieter",
+   "coming",
+   "stopped",
+   "muffled"
+  ],
+  "examples": [
+   "Attempted to use and no noise came out of the left side",
+   "One of them took a pair to school, and it all of a sudden would not produce sound",
+   "The first headphones I received had an electrical short that caused there to only be sound on one side",
+   "The wire connected to the speaker was soldered to both points",
+   "One of the speakers stopped working within a couple weeks"
+  ]
+ },
+ {
+  "cluster": 75,
+  "aspect": "comfort",
+  "name_similarity": 0.691,
+  "size": 356,
+  "keywords": [
+   "comfortable",
+   "uncomfortable",
+   "comfy",
+   "wear",
+   "wearing",
+   "soft",
+   "feel",
+   "comfort"
+  ],
+  "examples": [
+   "They are comfortable, non-tangle cord and fold up too!",
+   "They are soft and very adjustable",
+   "They loved them, said they were comfortable & worked great",
+   "These are comfortable and easy to use!",
+   "They are very, very comfortable"
+  ]
+ },
+ {
+  "cluster": 76,
+  "aspect": "comfort",
+  "name_similarity": 0.677,
+  "size": 168,
+  "keywords": [
+   "wear",
+   "wearing",
+   "wore",
+   "day",
+   "yard",
+   "worn",
+   "hours",
+   "forget"
+  ],
+  "examples": [
+   "I tried it to see if they were wearing them incorrectly",
+   "They started to do it after just a day or two of wearing them, and are basically unusable",
+   "I often wear them to bed",
+   "still have to keep adjusting while wearing",
+   "Wearing them as I write this"
+  ]
+ },
+ {
+  "cluster": 77,
+  "aspect": "comfort",
+  "name_similarity": 0.564,
+  "size": 240,
+  "keywords": [
+   "gym",
+   "aeropex",
+   "workout",
+   "headphones",
+   "flight",
+   "cycling",
+   "airplane",
+   "needed"
+  ],
+  "examples": [
+   "They worked great for our flights and my kids didnt complain once about sore ears",
+   "Don\u2019t want to use the airline headphones",
+   "I will definitely buy another pair for our older son before our next flight to replace the too-quiet headphones",
+   "You want headphones that work",
+   "I rely on good headphones while I'm at work"
+  ]
+ },
+ {
+  "cluster": 78,
+  "aspect": "general",
+  "name_similarity": 0.341,
+  "size": 84,
+  "keywords": [
+   "update",
+   "upgrade",
+   "ll",
+   "latest",
+   "version",
+   "updated",
+   "changes",
+   "later"
+  ],
+  "examples": [
+   "I will be back to update later",
+   "Look forward to seeing the next version!!!",
+   "I'll update after some time for more depth",
+   "Will update due to today being the first time using them",
+   "Thought I was getting a upgrade from the old the 10s"
+  ]
+ },
+ {
+  "cluster": 79,
+  "aspect": "sound",
+  "name_similarity": 0.593,
+  "size": 107,
+  "keywords": [
+   "hearing",
+   "aids",
+   "loss",
+   "deaf",
+   "aid",
+   "problems",
+   "mild",
+   "earplugs"
+  ],
+  "examples": [
+   "Students report that they can hear clearly",
+   "I swear children act like they deaf",
+   "No point in starting destoying his hearing at 6 years old",
+   "This combined with the need to wear masks nowadays due to Covid-19 means I probably adjust my earbuds more than average",
+   "But for day-to-day use by someone with average hearing, and at this price, you can't go wrong"
+  ]
+ },
+ {
+  "cluster": 80,
+  "aspect": "sound",
+  "name_similarity": 0.75,
+  "size": 384,
+  "keywords": [
+   "sound",
+   "sounded",
+   "quality",
+   "amazing",
+   "great",
+   "good",
+   "better",
+   "really"
+  ],
+  "examples": [
+   "They work fine, sound is find",
+   "Sounds is amazing and my 2-year-old son loves them",
+   "The sound quality is great, and they feel like they'll last a long time",
+   "Had ordered cheapy (Branded ones) in the past and the sound quality was rubbish, and they lasted less than 2 years",
+   "But overall they're great!awesome sound for the price"
+  ]
+ },
+ {
+  "cluster": 81,
+  "aspect": "sound",
+  "name_similarity": 0.616,
+  "size": 95,
+  "keywords": [
+   "sounded",
+   "sound",
+   "great",
+   "good",
+   "wise",
+   "unexaggerated",
+   "messy",
+   "canny"
+  ],
+  "examples": [
+   "They sound horrible",
+   "They sound great, look great, feel great quality-wise, and don't tangle",
+   "I haven\u2019t listened through these",
+   "they sound great",
+   "Besides all that they sound great"
+  ]
+ },
+ {
+  "cluster": 82,
+  "aspect": "general",
+  "name_similarity": 0.653,
+  "size": 193,
+  "keywords": [
+   "gift",
+   "christmas",
+   "granddaughter",
+   "loves",
+   "present",
+   "daughter",
+   "son",
+   "loved"
+  ],
+  "examples": [
+   "We have two kids and bought one for one of them, liked them so much ended up buying another one",
+   "My son is 7, he loves it",
+   "My youngest loves it",
+   "Bought it for my son",
+   "Don\u2019t know is for my grandson"
+  ]
+ },
+ {
+  "cluster": 83,
+  "aspect": "build",
+  "name_similarity": 0.437,
+  "size": 286,
+  "keywords": [
+   "cord",
+   "cable",
+   "wire",
+   "short",
+   "tangled",
+   "jack",
+   "wires",
+   "cords"
+  ],
+  "examples": [
+   "I like that the cord is flexible because that is where most of the head sets become defective",
+   "These are very cute and I really appreciate the fabric cord",
+   "Great quality - especially the flexible and durable cord",
+   "When school closed, they came home with the cord severely wound up",
+   "The cord is so ridiculously knotted and bound up that the inner cord is definitely damaged"
+  ]
+ },
+ {
+  "cluster": 84,
+  "aspect": "sound",
+  "name_similarity": 0.825,
+  "size": 151,
+  "keywords": [
+   "sounded",
+   "sound",
+   "bad",
+   "produced",
+   "thought",
+   "blown",
+   "tinny",
+   "neutral"
+  ],
+  "examples": [
+   "The voice (trebble) went out on it",
+   "unfortunately the sound was very low",
+   "The sound is poor if you're lucky to hear anything at all",
+   "The sound was quite good",
+   "Booty Cheek sound"
+  ]
+ },
+ {
+  "cluster": 85,
+  "aspect": "sound",
+  "name_similarity": 0.862,
+  "size": 729,
+  "keywords": [
+   "quality",
+   "sound",
+   "audio",
+   "good",
+   "average",
+   "poor",
+   "ok",
+   "excellent"
+  ],
+  "examples": [
+   "But I doubt that it will last long, sound quality normal",
+   "Sound quality is average",
+   "Sound quality is not great",
+   "Sound quality is good",
+   "My daughter likes it. sound quality seems good"
+  ]
+ },
+ {
+  "cluster": 86,
+  "aspect": "sound",
+  "name_similarity": 0.504,
+  "size": 290,
+  "keywords": [
+   "kids",
+   "school",
+   "son",
+   "loves",
+   "headphones",
+   "old",
+   "daughter",
+   "year"
+  ],
+  "examples": [
+   "He uses these headphones ALL the time",
+   "The best set of headphones I ever bought for my daughter",
+   "had these for almost a year now and he still hasnt broken them! greatest kid headphones ive ever purchased!",
+   "We went through three sets of children\u2019s headphones in one month before we discovered these",
+   "Bought these for my daughters new school year and she came home after 3 weeks of using them with no sound!"
+  ]
+ },
+ {
+  "cluster": 87,
+  "aspect": "shipping",
+  "name_similarity": 0.659,
+  "size": 57,
+  "keywords": [
+   "packaging",
+   "packaged",
+   "box",
+   "packing",
+   "package",
+   "arrived",
+   "wrapping",
+   "sealed"
+  ],
+  "examples": [
+   "Item was exactly as described by seller",
+   "They come packaged very nicely and held up during the school year",
+   "When I initially received the package- the shrink wrap was not on and appeared to be mishandled",
+   "Deceptive in that package is cute",
+   "Just received these and the packaging is very nice"
+  ]
+ },
+ {
+  "cluster": 88,
+  "aspect": "shipping",
+  "name_similarity": 0.781,
+  "size": 117,
+  "keywords": [
+   "arrived",
+   "delivery",
+   "shipping",
+   "fast",
+   "quickly",
+   "shipped",
+   "delivered",
+   "item"
+  ],
+  "examples": [
+   "Good price for the product and fast delivery",
+   "Product arrived as promised, quickly and on time",
+   "Came quickly and just as described",
+   "We didn't notice until they arrive (honestly just assumed they would have it)",
+   "And they arrived so quickly!"
+  ]
+ },
+ {
+  "cluster": 89,
+  "aspect": "comfort",
+  "name_similarity": 0.446,
+  "size": 100,
+  "keywords": [
+   "old",
+   "year",
+   "big",
+   "fit",
+   "adult",
+   "kids",
+   "size",
+   "fits"
+  ],
+  "examples": [
+   "These fit my grandson great",
+   "My 6 year old loves his and they fit him great",
+   "They are a good fit and very easy for my 5 year old to use",
+   "They fit all children and teachers too!",
+   "My daughter is 4, 98th percentile height and weight and they're a bit too big on her"
+  ]
+ },
+ {
+  "cluster": 90,
+  "aspect": "battery",
+  "name_similarity": 0.582,
+  "size": 129,
+  "keywords": [
+   "battery",
+   "life",
+   "hours",
+   "lasts",
+   "long",
+   "day",
+   "buds",
+   "case"
+  ],
+  "examples": [
+   "the battery life of the charging case and the buds themselves are great",
+   "These have the best battery life of any other earbud I've tried",
+   "You can see the amount of battery life for some devices in the bluetooth settings not all",
+   "The battery life has been great especially because of how easy it is to keep the buds charged when you are on the go, as long as you have the wireless charger juiced up",
+   "I do like the battery life on both the earbuds and the charging case"
+  ]
+ },
+ {
+  "cluster": 91,
+  "aspect": "general",
+  "name_similarity": 0.721,
+  "size": 125,
+  "keywords": [
+   "daughter",
+   "loves",
+   "granddaughter",
+   "kids",
+   "loved",
+   "likes",
+   "love",
+   "son"
+  ],
+  "examples": [
+   "Kiddo loves them",
+   "Daughter loves them",
+   "The children LOVE them",
+   "Granddaughter loves them",
+   "Granddaughter loved them at first"
+  ]
+ },
+ {
+  "cluster": 92,
+  "aspect": "general",
+  "name_similarity": 0.531,
+  "size": 100,
+  "keywords": [
+   "kids",
+   "children",
+   "kid",
+   "old",
+   "kiddos",
+   "perfect",
+   "year",
+   "child"
+  ],
+  "examples": [
+   "Great for kids",
+   "It was perfect for our great grandson",
+   "A must for any child",
+   "Great value for the money work well for kiddos",
+   "all together not terrible for a three year old"
+  ]
+ },
+ {
+  "cluster": 93,
+  "aspect": "general",
+  "name_similarity": 0.557,
+  "size": 86,
+  "keywords": [
+   "old",
+   "year",
+   "bought",
+   "kindergarten",
+   "yr",
+   "olds",
+   "kid",
+   "daughter"
+  ],
+  "examples": [
+   "He's 7 years old",
+   "My little girl is 4 and these still constantly hang down to her neck",
+   "We bought these for our 4 yr old son last year and they were great",
+   "I bought these your my 10 year old, he didn't like them",
+   "Bought them for my 3 year old who was excited to use them on sight"
+  ]
+ },
+ {
+  "cluster": 94,
+  "aspect": "comfort",
+  "name_similarity": 0.537,
+  "size": 144,
+  "keywords": [
+   "buds",
+   "eat",
+   "raycon",
+   "war",
+   "plus",
+   "different",
+   "beat",
+   "hell"
+  ],
+  "examples": [
+   "This is my second pair of buds due to the fact I lost my first pair",
+   "They sound as good as some higher dollar buds I've tried and seem to tolerate punishment a little better",
+   "So far I\u2019m loving my new buds!",
+   "It s like the buds are to big foe the case they came in",
+   "Hugely disappointed in this set of buds"
+  ]
+ },
+ {
+  "cluster": 95,
+  "aspect": "general",
+  "name_similarity": 0.533,
+  "size": 101,
+  "keywords": [
+   "school",
+   "learning",
+   "class",
+   "virtual",
+   "students",
+   "grade",
+   "uses",
+   "daughter"
+  ],
+  "examples": [
+   "I purchased for my daughter for school and she loved them and the teacher said they work great",
+   "I purchased some for my classroom based on the product, how it fit my students needs, and the reviews from others",
+   "perfect for school use",
+   "My daughter used this at school",
+   "I just bought another two to send with the kids to school"
+  ]
+ },
+ {
+  "cluster": 96,
+  "aspect": "general",
+  "name_similarity": 0.717,
+  "size": 84,
+  "keywords": [
+   "son",
+   "grandson",
+   "loves",
+   "bought",
+   "got",
+   "daughter",
+   "teenage",
+   "sons"
+  ],
+  "examples": [
+   "I think my son was just too rough on them",
+   "These are great quality and a very good option for a smaller child when you don't want to break the bank!",
+   "Son loves these",
+   "Our son doesn't seem to enjoy these",
+   "We purchased these last week since our sons PRE-K requires them and they are great"
+  ]
+ },
+ {
+  "cluster": 97,
+  "aspect": "general",
+  "name_similarity": 0.628,
+  "size": 61,
+  "keywords": [
+   "husband",
+   "wife",
+   "loves",
+   "hubby",
+   "likes",
+   "marriage",
+   "bought",
+   "purchased"
+  ],
+  "examples": [
+   "my husband has no problem",
+   "My wife loves these",
+   "But my husband loves these so far",
+   "I bought these for my husband and he absolutely loves them",
+   "The wife says she LOVES them so, there you go"
+  ]
+ },
+ {
+  "cluster": 98,
+  "aspect": "general",
+  "name_similarity": 0.753,
+  "size": 128,
+  "keywords": [
+   "gift",
+   "christmas",
+   "birthday",
+   "loves",
+   "got",
+   "husband",
+   "daughter",
+   "bought"
+  ],
+  "examples": [
+   "Got these for my oldest daughter for Christmas",
+   "Bought these for my girls and they love them",
+   "I returned them, because they were not the color I had ordered, and was contacted by customer service",
+   "My son hasn't taken them off since Christmas!!",
+   "My kids love these, will be buying for Christmas gifts"
+  ]
+ },
+ {
+  "cluster": 99,
+  "aspect": "connectivity",
+  "name_similarity": 0.534,
+  "size": 150,
+  "keywords": [
+   "iphone",
+   "apple",
+   "ipad",
+   "macbook",
+   "laptop",
+   "android",
+   "computer",
+   "windows"
+  ],
+  "examples": [
+   "Note that you will need the iphone/ipad adapter piece if apple is your go-to. as these have the old-school round jack",
+   "Works great with the ipad",
+   "If you can afford better ones like Apple go with Apple if not these will work good if you just need them for listening",
+   "did not last a year. right one stopped working. does not work with laptop (tried on 3 different brand laptops)Fine with iphone and ipad",
+   "Works well with my phone"
+  ]
+ },
+ {
+  "cluster": 100,
+  "aspect": "battery",
+  "name_similarity": 0.521,
+  "size": 260,
+  "keywords": [
+   "charging",
+   "usb",
+   "charger",
+   "cable",
+   "case",
+   "micro",
+   "charge",
+   "port"
+  ],
+  "examples": [
+   "He don't need to charge it just plug in his tablet!",
+   "Bundled this with a charger. both recieved extremely positive reviews",
+   "The charging case is attractive and fits easily in my pocket",
+   "Includes charger, instructions that you can scan and brings you to a website that provides even easier instructions",
+   "Nice case and battery"
+  ]
+ },
+ {
+  "cluster": 101,
+  "aspect": "price",
+  "name_similarity": 0.413,
+  "size": 200,
+  "keywords": [
+   "case",
+   "carrying",
+   "bag",
+   "pocket",
+   "nice",
+   "came",
+   "pockets",
+   "come"
+  ],
+  "examples": [
+   "It's displayed in the case",
+   "The next thing is the case is hard shell not cheap like material",
+   "Case is very sturdy",
+   "The case is really handy, and the fact that it includes different sizes of buds is great",
+   "Just took these out of the box and the case will not close"
+  ]
+ },
+ {
+  "cluster": 102,
+  "aspect": "battery",
+  "name_similarity": 0.521,
+  "size": 139,
+  "keywords": [
+   "case",
+   "charge",
+   "charging",
+   "charged",
+   "earbud",
+   "buds",
+   "earbuds",
+   "charger"
+  ],
+  "examples": [
+   "Case and buds came 100% charged",
+   "Love that it fits into the charger with the silicone nubs on the earbuds",
+   "I tried taking the ear piece off to see if that would let it low enough to hit the charging ends no",
+   "I received the buds fully charged and the case was at about 89% charged",
+   "Each earbud has its charge level displayed"
+  ]
+ },
+ {
+  "cluster": 103,
+  "aspect": "battery",
+  "name_similarity": 0.621,
+  "size": 100,
+  "keywords": [
+   "charge",
+   "charged",
+   "hours",
+   "charging",
+   "stopped",
+   "listening",
+   "days",
+   "day"
+  ],
+  "examples": [
+   "20 hrs of use before having to charge, I was driving across country using GPS and talking on the phone several times for about 10 minutes each time",
+   "I use them at the gym and omg im still trying to figure out when the battery gets low because these headphones stay charged for a very very very long time",
+   "I have had these headphones for half a year now, and I use them for at least a couple of hours every day",
+   "I received my headphones today in the mail I charged them for 4hrs",
+   "I can use these headphones for hours at a time for days and days before I get close to needing to charge"
+  ]
+ },
+ {
+  "cluster": 104,
+  "aspect": "mic",
+  "name_similarity": 0.315,
+  "size": 73,
+  "keywords": [
+   "app",
+   "download",
+   "install",
+   "android",
+   "apps",
+   "sell",
+   "iphone",
+   "required"
+  ],
+  "examples": [
+   "I love being able to see the amount of charge left without opening an app to find out",
+   "I honestly think they would benefit from having an app to help with some of below issues",
+   "The only thing is I wish they had the GPS functionality",
+   "after testing, it appeared to be an issue with the specific app on my phone and not with the product itself",
+   "Simple, easy to use app"
+  ]
+ },
+ {
+  "cluster": 105,
+  "aspect": "shipping",
+  "name_similarity": 0.47,
+  "size": 99,
+  "keywords": [
+   "customer",
+   "service",
+   "company",
+   "happiness",
+   "customers",
+   "dealt",
+   "costumer",
+   "rep"
+  ],
+  "examples": [
+   "Worth the customer service alone!",
+   "Nothing better than great customer service!",
+   "Please keep up the Excellent service that I love I love the service umm glad to be part of the Amazon family",
+   "It's a great company to work with!!!",
+   "Customer service is outstanding!"
+  ]
+ },
+ {
+  "cluster": 106,
+  "aspect": "battery",
+  "name_similarity": 0.7,
+  "size": 78,
+  "keywords": [
+   "case",
+   "charge",
+   "charged",
+   "recharge",
+   "charging",
+   "week",
+   "days",
+   "percentage"
+  ],
+  "examples": [
+   "4 hours listening and maybe 3 charges from the case",
+   "The case makes it very convenient to know how much battery life is left",
+   "Excited for the battery life indicator on the case",
+   "The case even lights up with the battery life percentage when you open them - so cute!",
+   "I'm so glad I opted for this model as the case has the battery percentage"
+  ]
+ },
+ {
+  "cluster": 107,
+  "aspect": "comfort",
+  "name_similarity": 0.672,
+  "size": 335,
+  "keywords": [
+   "comfortable",
+   "headphones",
+   "head",
+   "uncomfortable",
+   "wear",
+   "lightweight",
+   "fit",
+   "glasses"
+  ],
+  "examples": [
+   "My son is young so we were concerned with how the headphones would fit",
+   "The headphones are such great quality and so much more comfortable than the ones I previously got through a grant that were \"headphones for elementary students\"",
+   "My daughter was the recipient of these headphones and she is pleased with the fit, sound quality and portability",
+   "The Headphones are a perfect fit and the sound seems to be just right",
+   "I did buy 2 more pairs of these headphones because they are comfortable, have great sound quality and the pair that stayed in the van work perfectly fine"
+  ]
+ },
+ {
+  "cluster": 108,
+  "aspect": "connectivity",
+  "name_similarity": 0.531,
+  "size": 116,
+  "keywords": [
+   "range",
+   "bluetooth",
+   "feet",
+   "signal",
+   "away",
+   "distance",
+   "walk",
+   "ft"
+  ],
+  "examples": [
+   "The range away from my phone was probably a good 20 feet at least, so that was great as I could walk around my office or home without having my phone on me and be able to communicate",
+   "The only downside is the range away from the device isn\u2019t as far as previous versions of this brand",
+   "Really good range",
+   "I'd say I was around 30 to 40 feet away on the treadmill (one large room no walls to block the signal)",
+   "Bluetooth reach was not as advertised"
+  ]
+ },
+ {
+  "cluster": 109,
+  "aspect": "general",
+  "name_similarity": 0.473,
+  "size": 189,
+  "keywords": [
+   "review",
+   "reviews",
+   "write",
+   "update",
+   "leave",
+   "read",
+   "ratings",
+   "waited"
+  ],
+  "examples": [
+   "I'm only just now writing this review because we're about to go on another road trip",
+   "Not paid or compensated in any way for this review",
+   "Heck, they were good enough to get me to write a review, if that's any indication",
+   "EDIT: everything in my review is still true",
+   "product consistent with good reviews"
+  ]
+ },
+ {
+  "cluster": 110,
+  "aspect": "battery",
+  "name_similarity": 0.759,
+  "size": 591,
+  "keywords": [
+   "charge",
+   "charged",
+   "charging",
+   "charger",
+   "hold",
+   "won",
+   "charges",
+   "fully"
+  ],
+  "examples": [
+   "I love the fact that that i don\u2019t have to charge them!",
+   "They don\u2019t charge anymore",
+   "Who wants to remove those every time you charge?",
+   "It also will not charge",
+   "One nice feature with the base is that it uses a USB-C cable, so a fast-charge of the base occurs"
+  ]
+ },
+ {
+  "cluster": 111,
+  "aspect": "mic",
+  "name_similarity": 0.576,
+  "size": 82,
+  "keywords": [
+   "headset",
+   "headsets",
+   "hub",
+   "turning",
+   "button",
+   "fixes",
+   "stress",
+   "bt"
+  ],
+  "examples": [
+   "the headset stayed on",
+   "Unfortunately, one of the headsets broke off the plug-in tip",
+   "So if you are finished with the headset you just press the middle button and it tells you the headset is off",
+   "the headset constantly shuts off and back on",
+   "I haven't had that issue with this headset"
+  ]
+ },
+ {
+  "cluster": 112,
+  "aspect": "mic",
+  "name_similarity": 0.529,
+  "size": 199,
+  "keywords": [
+   "headset",
+   "headsets",
+   "technology",
+   "best",
+   "used",
+   "aeropex",
+   "moda",
+   "maxed"
+  ],
+  "examples": [
+   "Well, this headset look really nice",
+   "I have bought 2 of these headsets",
+   "I am an elementary school teacher and have gone through various headset brands",
+   "I got the headset to allow me to listen to audiobooks on walks and runs through the neighborhood",
+   "I am coming from taotronics wireless headset and the difference is staggering"
+  ]
+ },
+ {
+  "cluster": 113,
+  "aspect": "battery",
+  "name_similarity": 0.639,
+  "size": 143,
+  "keywords": [
+   "battery",
+   "life",
+   "hours",
+   "days",
+   "lasts",
+   "long",
+   "day",
+   "week"
+  ],
+  "examples": [
+   "Battery life is awesome too, as I charge them a couple of times a week",
+   "Don\u2019t know about battery life, as I just received them",
+   "First off, battery life, I use them every day and charge them once a week",
+   "These have terrible battery, with mine only lasting about 45 minutes on a full charge",
+   "Can't say about battery life bec I naver use them more than an hour of two at a time"
+  ]
+ },
+ {
+  "cluster": 114,
+  "aspect": "connectivity",
+  "name_similarity": 0.776,
+  "size": 384,
+  "keywords": [
+   "bluetooth",
+   "connection",
+   "tooth",
+   "connect",
+   "device",
+   "connected",
+   "blue",
+   "computer"
+  ],
+  "examples": [
+   "This new pair worked good for 2 weeks now each time I use them they drop connection to my Bluetooth like every 5 minutes",
+   "we had to purchase a Bluetooth device for my husbands computer, then they connected and worked perfectly",
+   "I have checked the latest drivers are installed, troubleshoot the Bluetooth and Audioplay and everything seems apparently fine",
+   "Second part easy to set up with bluetooth",
+   "Other ones will cut out when there are lots of people with Bluetooth around\u2026 and be scratchy and not stay connected well"
+  ]
+ },
+ {
+  "cluster": 115,
+  "aspect": "battery",
+  "name_similarity": 0.847,
+  "size": 131,
+  "keywords": [
+   "lasts",
+   "battery",
+   "batteries",
+   "long",
+   "forever",
+   "hours",
+   "day",
+   "time"
+  ],
+  "examples": [
+   "So far the battery has lasted longer than expected",
+   "The battery lasts a long time before needing to be recharged",
+   "I am impressed with how long the battery lasts",
+   "The battery will last several shifts before needing charged",
+   "The battery lasts all day (at work) & then some"
+  ]
+ },
+ {
+  "cluster": 116,
+  "aspect": "battery",
+  "name_similarity": 0.753,
+  "size": 420,
+  "keywords": [
+   "life",
+   "battery",
+   "long",
+   "hours",
+   "excellent",
+   "amazing",
+   "longer",
+   "lasting"
+  ],
+  "examples": [
+   "Not sure about battery life yet",
+   "And battery life",
+   "Battery life is also superb",
+   "I\u2019ll update my review after I get more usage out of these and the battery life",
+   "The battery life is unmatched"
+  ]
+ },
+ {
+  "cluster": 117,
+  "aspect": "connectivity",
+  "name_similarity": 0.709,
+  "size": 171,
+  "keywords": [
+   "devices",
+   "connect",
+   "device",
+   "connected",
+   "multiple",
+   "phone",
+   "laptop",
+   "cell"
+  ],
+  "examples": [
+   "I wish they could pair to 2 devices at the same time",
+   "Connects very easily with your phone first time every time",
+   "And that's a little aggravating because, if I'm not aware my music is playing then it's unnecessarily draining my battery on both devices",
+   "Won't connect to phone",
+   "They connect quickly with my Samsung Note10+ and stay connected a good distance away"
+  ]
+ },
+ {
+  "cluster": 118,
+  "aspect": "connectivity",
+  "name_similarity": 0.76,
+  "size": 235,
+  "keywords": [
+   "disconnect",
+   "connection",
+   "connect",
+   "connected",
+   "reconnect",
+   "connecting",
+   "disconnecting",
+   "disconnected"
+  ],
+  "examples": [
+   "Broken the connection Just about 20-30 times using",
+   "They turn on and connect immediately after removing from the case",
+   "The right one will not turn off and is constantly reconnecting when I don\u2019t want it to",
+   "I have never had any connection issues, I connected them to my phone the day I got them and have never had to pair them again and I did the same with the old pair and over a year never had to re pair them just pull them out of the case and press play",
+   "I can be listening for various lengths of times and the just say connection lost and I have to reconnect them"
+  ]
+ },
+ {
+  "cluster": 119,
+  "aspect": "shipping",
+  "name_similarity": 0.356,
+  "size": 89,
+  "keywords": [
+   "expectations",
+   "expected",
+   "exceeded",
+   "expecting",
+   "expect",
+   "exceed",
+   "didn",
+   "expectation"
+  ],
+  "examples": [
+   "with his ASD that's to be expected",
+   "I expected that",
+   "They are everything we expected and more",
+   "I had high hopes nope",
+   "so far it exceeds expectations"
+  ]
+ },
+ {
+  "cluster": 120,
+  "aspect": "sound",
+  "name_similarity": 0.726,
+  "size": 219,
+  "keywords": [
+   "static",
+   "audio",
+   "playing",
+   "jack",
+   "staticky",
+   "cut",
+   "started",
+   "sounds"
+  ],
+  "examples": [
+   "The sound stopped working",
+   "No sound after 7 months with only moderate use",
+   "Due to my son pulling at the cord at the jack, and pushing it too hard into the jack on the tablet, the sound began to crackle",
+   "the sound is barely audible",
+   "The sound is muffled and on the lower end"
+  ]
+ },
+ {
+  "cluster": 121,
+  "aspect": "connectivity",
+  "name_similarity": 0.763,
+  "size": 240,
+  "keywords": [
+   "pairing",
+   "paired",
+   "easy",
+   "pair",
+   "easily",
+   "iphone",
+   "phone",
+   "pairs"
+  ],
+  "examples": [
+   "They paired easily, the battery life is great, and the sound quality is impressive",
+   "They connected easily band quickly for me",
+   "I did not even pair these to give advise on sound",
+   "The quality good for the price, they sound good, the pairing is easy",
+   "quick to connect and easy to pair"
+  ]
+ },
+ {
+  "cluster": 122,
+  "aspect": "connectivity",
+  "name_similarity": 0.81,
+  "size": 98,
+  "keywords": [
+   "pairing",
+   "paired",
+   "unpair",
+   "mode",
+   "pair",
+   "unpaired",
+   "forget",
+   "won"
+  ],
+  "examples": [
+   "Plugged them into my ears and they automatically went into pairing mode",
+   "Put them in the case for few seconds and when you remove them they are in pairing mode",
+   "I've unpaired and paired several times and still no good",
+   "is not paired with the Google Pixel 6 pro after the phone software update, I called the company, they do not have the solution",
+   "This causes frequent adjusting which often leads to unnecessary things happening to the device it's paired to"
+  ]
+ },
+ {
+  "cluster": 123,
+  "aspect": "build",
+  "name_similarity": 0.797,
+  "size": 247,
+  "keywords": [
+   "broke",
+   "broken",
+   "break",
+   "apart",
+   "tape",
+   "plastic",
+   "hinge",
+   "months"
+  ],
+  "examples": [
+   "Broke after a couple months",
+   "Bought these for kids to use for school, they did break after about half a year in the backpack everyday",
+   "It broke a bit easily for my 7 year old",
+   "They havent broke lol",
+   "They broke within 2 months"
+  ]
+ },
+ {
+  "cluster": 124,
+  "aspect": "sound",
+  "name_similarity": 0.682,
+  "size": 167,
+  "keywords": [
+   "loud",
+   "louder",
+   "quiet",
+   "wish",
+   "volume",
+   "plenty",
+   "environment",
+   "bit"
+  ],
+  "examples": [
+   "Solid construction and don\u2019t go too loud",
+   "The only thing that would make me love them more is if they had a volume limit on them",
+   "too loud for kids",
+   "They are not too quiet",
+   "The headphones are are not very loud"
+  ]
+ },
+ {
+  "cluster": 125,
+  "aspect": "controls",
+  "name_similarity": 0.67,
+  "size": 162,
+  "keywords": [
+   "touch",
+   "controls",
+   "button",
+   "buttons",
+   "adjust",
+   "control",
+   "right",
+   "sensitive"
+  ],
+  "examples": [
+   "These headphones are very simple to operate and do not come without any fancy bells and whistles like volume control and etc",
+   "It's almost impossible to adjust the position in your ear without touching the control and causing an action",
+   "These are fine, I just find myself always pausing my music when I don\u2019t mean to because of the sensitivity of the finger print area on the actual ear pieces",
+   "I also have to get used to the tapping on the earbud to make changes",
+   "The buds are very responsive to touch"
+  ]
+ },
+ {
+  "cluster": 126,
+  "aspect": "comfort",
+  "name_similarity": 0.647,
+  "size": 174,
+  "keywords": [
+   "plastic",
+   "ear",
+   "piece",
+   "foam",
+   "pads",
+   "fell",
+   "padding",
+   "cup"
+  ],
+  "examples": [
+   "The mesh came out in my son\u2019s ear",
+   "I have always had issues with wireless earmuffs fall out",
+   "The problem was that they would not stay properly seated in the ear for more than a few minutes",
+   "the only problem was it was too big for my ear",
+   "Also, the shape didn\u2019t stay in my ear and would frequently fall out"
+  ]
+ },
+ {
+  "cluster": 127,
+  "aspect": "sound",
+  "name_similarity": 0.722,
+  "size": 186,
+  "keywords": [
+   "earbuds",
+   "quality",
+   "buds",
+   "sound",
+   "wired",
+   "ear",
+   "tinny",
+   "better"
+  ],
+  "examples": [
+   "Also found that the sound was only really great when the ear pieces were exactly perfectly placed in my ear",
+   "The star of the show with these buds is the sound quality and water resistance",
+   "I used a couple of online earbud sound test websites to do the comparisons",
+   "they sound better than my old wired earbuds",
+   "I was extremely surprised with the quality of the earbuds and the sound"
+  ]
+ },
+ {
+  "cluster": 128,
+  "aspect": "controls",
+  "name_similarity": 0.659,
+  "size": 161,
+  "keywords": [
+   "pause",
+   "skip",
+   "song",
+   "tap",
+   "button",
+   "play",
+   "songs",
+   "skipping"
+  ],
+  "examples": [
+   "It began turning the volume all the way down on it's own, or pausing and resuming the music repeatedly",
+   "Then you gotta put your finger on it constantly to resume the music",
+   "Sometimes it'll reverse or forward the music",
+   "It's very easy to unintentionally pause the music when you're trying to adjust the fit of the buds",
+   "No big deal -- just touch it again to re-start your music or podcast"
+  ]
+ },
+ {
+  "cluster": 129,
+  "aspect": "controls",
+  "name_similarity": 0.582,
+  "size": 243,
+  "keywords": [
+   "issue",
+   "fix",
+   "problem",
+   "troubleshooting",
+   "tried",
+   "reset",
+   "resolved",
+   "glitch"
+  ],
+  "examples": [
+   "Definitely do not have this problem with these",
+   "Luckily I know electronics and was able to fix it",
+   "Exact same issue happened again",
+   "But the worst thing is some kind of hardware or software/firmware issue",
+   "Others have reported this exact same issue and so far there's not been a fix"
+  ]
+ },
+ {
+  "cluster": 130,
+  "aspect": "controls",
+  "name_similarity": 0.422,
+  "size": 102,
+  "keywords": [
+   "issue",
+   "issues",
+   "problems",
+   "problem",
+   "whatsoever",
+   "cosmetic",
+   "minor",
+   "biggest"
+  ],
+  "examples": [
+   "the other problems are 3 strikes for me on these",
+   "No issues whatsoever",
+   "However, there are some substantial issues",
+   "I'm not sure how it isn't an issue for more people",
+   "These aren't big issues though"
+  ]
+ },
+ {
+  "cluster": 131,
+  "aspect": "sound",
+  "name_similarity": 0.46,
+  "size": 109,
+  "keywords": [
+   "galaxy",
+   "samsung",
+   "buds",
+   "plus",
+   "original",
+   "earbuds",
+   "better",
+   "note"
+  ],
+  "examples": [
+   "I bought these to replace some first generation Galaxy buds that met an untimely demise in a wash cycle",
+   "if they're on par with the Galaxy buds, I'll be happy",
+   "I was going to buy the Google pixel buds for $100 , a coworker told me about these, so I decided to order them and try them out",
+   "I kept buying earbuds because I couldnt always use my galaxy buds on my PC, since 6hr battery life",
+   "These blow away ear buds from Samsung and Jabra"
+  ]
+ },
+ {
+  "cluster": 132,
+  "aspect": "comfort",
+  "name_similarity": 0.599,
+  "size": 120,
+  "keywords": [
+   "sleep",
+   "asleep",
+   "sleeping",
+   "sleeper",
+   "night",
+   "fall",
+   "bed",
+   "lay"
+  ],
+  "examples": [
+   "I use headphones to go back to sleep easily after waking at night",
+   "This is especially good at night when I'm in bed and i cannot use my headphones",
+   "These earbuds are very comfortable and provide just the right amount of noise cancellation to help me watch something on my iPad while I fall asleep",
+   "I paired them to my phone and, using the white noise app, am able to fall asleep peacefully",
+   "This is enough to me: I can wear this pair to listen to youtube for nearly a couple of hours, fall asleep with them, and the next morning continue the listening for more than another hour"
+  ]
+ },
+ {
+  "cluster": 133,
+  "aspect": "sound",
+  "name_similarity": 0.774,
+  "size": 273,
+  "keywords": [
+   "volume",
+   "loud",
+   "louder",
+   "low",
+   "max",
+   "higher",
+   "increase",
+   "high"
+  ],
+  "examples": [
+   "Seem to regulate volume",
+   "Be mindful of the volume!",
+   "It can get pretty loud",
+   "since they are a children's product it would be nice if that had a built in volume threshold",
+   "Not too too loud"
+  ]
+ },
+ {
+  "cluster": 134,
+  "aspect": "controls",
+  "name_similarity": 0.618,
+  "size": 188,
+  "keywords": [
+   "volume",
+   "control",
+   "adjust",
+   "button",
+   "controls",
+   "buttons",
+   "click",
+   "device"
+  ],
+  "examples": [
+   "One thing I overlooked, is that they do not have a volume-limiting option",
+   "They don't have a volume control so you control that on whatever device you're using",
+   "Note that there is NO volume control on headphones themselves, so this won't work for most people",
+   "No volume control",
+   "The volume is controlled by the device you use, we've used them on our tablets and laptops and love them!"
+  ]
+ },
+ {
+  "cluster": 135,
+  "aspect": "comfort",
+  "name_similarity": 0.472,
+  "size": 208,
+  "keywords": [
+   "wireless",
+   "earbuds",
+   "wired",
+   "buds",
+   "true",
+   "bluetooth",
+   "earphones",
+   "looking"
+  ],
+  "examples": [
+   "they're not and the base that they go in does not seem to last as long charge wise as the older ones no matter what earpiece I use still not impressed I'm actually disappointed with how they talk this pair up with no results people can hear you going down the road with window down or whatever noise and background",
+   "With the wireless design, I am looking forward to NOT catching my earbud wires on anything as I do my chores around the house and yard",
+   "Also $40 ain't bad for some completely wireless touch sensitive earbuds when they work",
+   "A $20 set of wired ear buds blow these out of the water sound quality wise",
+   "I\u2019ve purchased several sets of bluetooth earbuds over the last few years"
+  ]
+ },
+ {
+  "cluster": 136,
+  "aspect": "sound",
+  "name_similarity": 0.463,
+  "size": 103,
+  "keywords": [
+   "wireless",
+   "wired",
+   "headphones",
+   "headphone",
+   "link",
+   "headset",
+   "partially",
+   "prefer"
+  ],
+  "examples": [
+   "In the case of headphones, I wanted a wired version that would last several years of travel, school, etc",
+   "These are completely wireless, have great sound quality and were very easy to link to my phone",
+   "I've owned two other wireless headphones and these have much more bass, battery life, and just overall quality",
+   "I have tried a few bargain Bluetooth headphone",
+   "Use case : needed wireless headset to keep me motivated during work outs and cardio"
+  ]
+ },
+ {
+  "cluster": 137,
+  "aspect": "price",
+  "name_similarity": 0.859,
+  "size": 180,
+  "keywords": [
+   "worth",
+   "money",
+   "penny",
+   "investment",
+   "waste",
+   "definitely",
+   "totally",
+   "opinion"
+  ],
+  "examples": [
+   "Totally worth the small amount paid for them",
+   "That makes this purchase worth everything, really",
+   "Worth the money",
+   "Not worth the money",
+   "Not worth it"
+  ]
+ },
+ {
+  "cluster": 138,
+  "aspect": "general",
+  "name_similarity": 0.696,
+  "size": 181,
+  "keywords": [
+   "recommend",
+   "highly",
+   "friends",
+   "definitely",
+   "recommended",
+   "recommending",
+   "hesitate",
+   "recommendation"
+  ],
+  "examples": [
+   "Would not recommend these",
+   "I can't recommend these enough!",
+   "I do not recommend these",
+   "So I would recommend these for sure!",
+   "I would not recommend purchasing these"
+  ]
+ },
+ {
+  "cluster": 139,
+  "aspect": "comfort",
+  "name_similarity": 0.367,
+  "size": 45,
+  "keywords": [
+   "snoring",
+   "snores",
+   "husband",
+   "partner",
+   "husbands",
+   "snore",
+   "sleep",
+   "sleeping"
+  ],
+  "examples": [
+   "Great if you have to deal with a friend on the road that snores at night",
+   "If you sleep with a heavy snorer these are not going to completely cancel that out",
+   "If your partner snores, you may hear it",
+   "My husband snores as well as the dog",
+   "I have the volume low, so I can still hear what\u2019s going on with enough sound to muffle the snoring"
+  ]
+ },
+ {
+  "cluster": 140,
+  "aspect": "mic",
+  "name_similarity": 0.546,
+  "size": 93,
+  "keywords": [
+   "tv",
+   "husband",
+   "wife",
+   "hear",
+   "room",
+   "house",
+   "watch",
+   "watching"
+  ],
+  "examples": [
+   "She watches all her favorite movies on her tablet and blocks out the noise with her headphones",
+   "can blast a tv tablet or stereo n still hear you over it. lol",
+   "I have grands over on the weekends and finally I can hear my football games and not three different tablets",
+   "I have to constantly remind her to turn down the volume of her iPad because sometimes I can still hear what she has going on on her tablet through the earphones",
+   "My husband does not like hearing the speaker phone when he's trying to concentrate on his iPhone"
+  ]
+ },
+ {
+  "cluster": 141,
+  "aspect": "comfort",
+  "name_similarity": 0.501,
+  "size": 331,
+  "keywords": [
+   "sleep",
+   "asleep",
+   "night",
+   "sleeping",
+   "bed",
+   "listen",
+   "meditation",
+   "husband"
+  ],
+  "examples": [
+   "He likes to lay down and watch his iPad and he's able to keep these one for quite a while without feeling uncomfortable",
+   "But I feel like I'm in a movie theater when I watch discovery+ on my phone at night before bed",
+   "I like to listen to music from mi Ipod while I fall asleep",
+   "I purchased these earbuds to use as white noise for sleeping",
+   "I can now watch my favorite shows in bed without disturbing my husband!"
+  ]
+ },
+ {
+  "cluster": 142,
+  "aspect": "shipping",
+  "name_similarity": 0.659,
+  "size": 95,
+  "keywords": [
+   "response",
+   "manufacturer",
+   "support",
+   "contact",
+   "company",
+   "email",
+   "contacted",
+   "customer"
+  ],
+  "examples": [
+   "Attempted to email via website, kept bouncing",
+   "I've reached out to Support for help and am waiting for a response at this time",
+   "I contacted customer support",
+   "Their response time was super fast, and went above and beyond on resolution",
+   "I had some trouble with making calls so I contacted the seller and their customer service is excellent"
+  ]
+ },
+ {
+  "cluster": 143,
+  "aspect": "shipping",
+  "name_similarity": 0.607,
+  "size": 141,
+  "keywords": [
+   "return",
+   "returned",
+   "returning",
+   "sending",
+   "unfortunately",
+   "send",
+   "going",
+   "received"
+  ],
+  "examples": [
+   "I want to exchange them",
+   "These will promptly go back",
+   "I am just returning theses",
+   "I returned these",
+   "I\u2019m going to be returning these"
+  ]
+ },
+ {
+  "cluster": 144,
+  "aspect": "shipping",
+  "name_similarity": 0.648,
+  "size": 153,
+  "keywords": [
+   "return",
+   "returning",
+   "refund",
+   "window",
+   "returned",
+   "credit",
+   "missed",
+   "item"
+  ],
+  "examples": [
+   "i waited too long and that window has closed",
+   "Exchanged it for another one",
+   "did not function check until gift was unwrapped a day after return window",
+   "I have never decided to return an item so quickly",
+   "Return was no problem"
+  ]
+ },
+ {
+  "cluster": 145,
+  "aspect": "shipping",
+  "name_similarity": 0.6,
+  "size": 108,
+  "keywords": [
+   "replacement",
+   "replaced",
+   "replace",
+   "sent",
+   "contacted",
+   "customer",
+   "service",
+   "company"
+  ],
+  "examples": [
+   "I contacted the company and they sent out a replacement without any problems!!!",
+   "I'm looking for a replacement now, and I won't buy these again",
+   "Amazon let me exchange them (they are great about that) and i just exchanged them for the same item thinking that the first one might be defective",
+   "I dont want a replacement. too unreliable",
+   "Most I had ended up having to replace just months later"
+  ]
+ },
+ {
+  "cluster": 146,
+  "aspect": "build",
+  "name_similarity": 0.519,
+  "size": 86,
+  "keywords": [
+   "warranty",
+   "claim",
+   "website",
+   "registering",
+   "file",
+   "submit",
+   "expired",
+   "repair"
+  ],
+  "examples": [
+   "Says there is a 2 year warranty",
+   "18 month warranty",
+   "Just got this product and am in the process of activating the Extended Warranty",
+   "Trying to file a claim since it's still under warranty. tried registering the product on their site at least 8 times",
+   "Has a 1 year warranty"
+  ]
+ },
+ {
+  "cluster": 147,
+  "aspect": "controls",
+  "name_similarity": 0.548,
+  "size": 408,
+  "keywords": [
+   "headphone",
+   "headphones",
+   "problem",
+   "turn",
+   "devices",
+   "randomly",
+   "annoying",
+   "phone"
+  ],
+  "examples": [
+   "I did find a way around this by setting the headphone volume limit on the ipad (under settings)",
+   "It has not even been a month of usage and the right headphone does not work",
+   "The previous headphones I had purchased you could barely hear even when turned up all the way",
+   "You can only hear out of one headphone",
+   "I put the headphones on myself"
+  ]
+ },
+ {
+  "cluster": 148,
+  "aspect": "general",
+  "name_similarity": 0.438,
+  "size": 49,
+  "keywords": [
+   "exactly",
+   "looking",
+   "wanted",
+   "needed",
+   "victor",
+   "perfect",
+   "fronts",
+   "upsetting"
+  ],
+  "examples": [
+   "Can't find a happy medium",
+   "What else do you need!!!",
+   "So I bought these and it was exactly what I wanted!",
+   "These are exactly what I wanted",
+   "These were just what we were looking for"
+  ]
+ },
+ {
+  "cluster": 149,
+  "aspect": "build",
+  "name_similarity": 0.631,
+  "size": 815,
+  "keywords": [
+   "months",
+   "lasted",
+   "use",
+   "using",
+   "daily",
+   "used",
+   "week",
+   "day"
+  ],
+  "examples": [
+   "They lasted about 6 months or so before they finally quit working",
+   "Only lasted my son 3 months!",
+   "Put them away nicely and they will last even nicer",
+   "Now we have no problems with these",
+   "Lasted a week"
+  ]
+ },
+ {
+  "cluster": 150,
+  "aspect": "comfort",
+  "name_similarity": 0.512,
+  "size": 470,
+  "keywords": [
+   "headphones",
+   "broke",
+   "headphone",
+   "months",
+   "years",
+   "broken",
+   "lasted",
+   "replace"
+  ],
+  "examples": [
+   "I have been through over 50 pairs of headphones and ear muffs",
+   "The headphones have lasted 2 weeks in my classroom, which is a record",
+   "Headphone connection broke - don't buy. please see the picture",
+   "First pair of headphones to last more than 3 months",
+   "Usually by now any other headphones we bought would have been destroyed"
+  ]
+ },
+ {
+  "cluster": 151,
+  "aspect": "build",
+  "name_similarity": 0.559,
+  "size": 75,
+  "keywords": [
+   "left",
+   "working",
+   "stopped",
+   "right",
+   "sides",
+   "month",
+   "shortly",
+   "channel"
+  ],
+  "examples": [
+   "When received one side did not work at all",
+   "Mine were dead on the right side",
+   "But it seems to stay with the right one no matter what I do",
+   "The left is perfect",
+   "I've been using it for only 3 days now and the right one is already not working"
+  ]
+ },
+ {
+  "cluster": 152,
+  "aspect": "controls",
+  "name_similarity": 0.423,
+  "size": 113,
+  "keywords": [
+   "annoying",
+   "notice",
+   "bother",
+   "irritating",
+   "difference",
+   "frustrating",
+   "happens",
+   "obnoxious"
+  ],
+  "examples": [
+   "ANNOYING, IRRITATING and for me impossible to live with",
+   "The nuances aren't something I can't deal with",
+   "What a frustration",
+   "This happens constantly",
+   "have noticed little to no difference"
+  ]
+ },
+ {
+  "cluster": 153,
+  "aspect": "build",
+  "name_similarity": 0.445,
+  "size": 217,
+  "keywords": [
+   "works",
+   "worked",
+   "job",
+   "advertised",
+   "does",
+   "work",
+   "gets",
+   "box"
+  ],
+  "examples": [
+   "Worked as expected",
+   "It worked well for about 3 months \ud83d\ude11",
+   "Works great and for the price",
+   "It worked well",
+   "Bought this for my daughter and it works fabulous!"
+  ]
+ },
+ {
+  "cluster": 154,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.732,
+  "size": 71,
+  "keywords": [
+   "plane",
+   "flight",
+   "flights",
+   "planes",
+   "noisy",
+   "fly",
+   "airplane",
+   "noise"
+  ],
+  "examples": [
+   "They were loud enough for her to watch movies on a flight",
+   "Loud enough for a flight",
+   "I use them on flights, again, isolation is great and they block out very well, which I prefer",
+   "Works well as noise cancelling to sleep on planes or when sharing a room on trips",
+   "I plan on taking them when I fly for watching videos on my Ipad or just for basic noise cancelation"
+  ]
+ },
+ {
+  "cluster": 155,
+  "aspect": "price",
+  "name_similarity": 0.635,
+  "size": 110,
+  "keywords": [
+   "brand",
+   "brands",
+   "products",
+   "names",
+   "hundreds",
+   "dollars",
+   "company",
+   "competitors"
+  ],
+  "examples": [
+   "My daughter says it's better than the ones from the store",
+   "This is definitely worth the buy considering the price when compared to the bigger brands out there",
+   "Other than that it\u2019s still a good product and a great price alternative to some of the more expensive household names",
+   "Will buy this brand again!",
+   "So much so that it compares nicely to other major brands"
+  ]
+ },
+ {
+  "cluster": 156,
+  "aspect": "sound",
+  "name_similarity": 0.57,
+  "size": 161,
+  "keywords": [
+   "headphones",
+   "review",
+   "reviews",
+   "expectations",
+   "disappointed",
+   "earphones",
+   "disappoint",
+   "exceeded"
+  ],
+  "examples": [
+   "Came quickly, seem like quality headphones",
+   "I liked these headphones until one side just stopped working just a few months of using them",
+   "These headphones exceeded my expectations",
+   "The headphones were great",
+   "Headphones were made well"
+  ]
+ },
+ {
+  "cluster": 157,
+  "aspect": "sound",
+  "name_similarity": 0.601,
+  "size": 117,
+  "keywords": [
+   "best",
+   "owned",
+   "ve",
+   "worst",
+   "headphones",
+   "earphones",
+   "hands",
+   "used"
+  ],
+  "examples": [
+   "Best set of headphones I've ever had",
+   "both have been well-suited to these headphones",
+   "Best sounding headphones I've had, and the mic was good",
+   "Pretty standard headphones",
+   "I'm a bit picky when it comes down to sound in my head/earphones so this one def impressed me"
+  ]
+ },
+ {
+  "cluster": 158,
+  "aspect": "general",
+  "name_similarity": 0.359,
+  "size": 68,
+  "keywords": [
+   "figure",
+   "care",
+   "know",
+   "idea",
+   "drives",
+   "explain",
+   "law",
+   "don"
+  ],
+  "examples": [
+   "hey. you never know",
+   "That's not the case here",
+   "that drives me crazy",
+   "I don't care",
+   "How insane is that??"
+  ]
+ },
+ {
+  "cluster": 159,
+  "aspect": "general",
+  "name_similarity": 0.65,
+  "size": 268,
+  "keywords": [
+   "say",
+   "ok",
+   "awesome",
+   "better",
+   "overall",
+   "aren",
+   "bad",
+   "okay"
+  ],
+  "examples": [
+   "They were good",
+   "They are true to form",
+   "They are awesome!!",
+   "My only complaint is that they are a little too good",
+   "These were just right"
+  ]
+ },
+ {
+  "cluster": 160,
+  "aspect": "general",
+  "name_similarity": 0.605,
+  "size": 142,
+  "keywords": [
+   "perfect",
+   "amazing",
+   "awesome",
+   "great",
+   "fantastic",
+   "things",
+   "cute",
+   "terrific"
+  ],
+  "examples": [
+   "These are awesome!",
+   "These have been great",
+   "for the most part, these are great!",
+   "These are great!",
+   "These are good ngl"
+  ]
+ },
+ {
+  "cluster": 161,
+  "aspect": "connectivity",
+  "name_similarity": 0.617,
+  "size": 92,
+  "keywords": [
+   "earbud",
+   "earbuds",
+   "connect",
+   "disconnect",
+   "pairing",
+   "paired",
+   "automatically",
+   "phone"
+  ],
+  "examples": [
+   "Earbuds paired via Bluetooth fine with the laptop",
+   "After about 3 weeks of having mine I started experiencing problems where the earbuds would pair and say \"Primary\" and \"Secondary\" instead of syncing the sound",
+   "On top of that, it always seems to slip out no matter which earbud I switch it to",
+   "3 other earbuds and headphones work on the same phone in the same place",
+   "This earbuds are annoying if you want to connect them to different devices"
+  ]
+ },
+ {
+  "cluster": 162,
+  "aspect": "comfort",
+  "name_similarity": 0.757,
+  "size": 224,
+  "keywords": [
+   "comfortable",
+   "ears",
+   "ear",
+   "soft",
+   "padding",
+   "cushion",
+   "wear",
+   "uncomfortable"
+  ],
+  "examples": [
+   "Ear pieces are very padded, cord is durable, good quality sound",
+   "Comfortable on the ears, not too big for my travel purse, pretty color",
+   "They are super soft when on the ears and now my husband and I can watch a movie without hearing theirs!",
+   "Good cushioning around the ear pieces",
+   "He says they are very comfortable and he likes them much better than ear buds!"
+  ]
+ },
+ {
+  "cluster": 163,
+  "aspect": "comfort",
+  "name_similarity": 0.519,
+  "size": 168,
+  "keywords": [
+   "earbud",
+   "bud",
+   "ear",
+   "working",
+   "stopped",
+   "earbuds",
+   "buds",
+   "worked"
+  ],
+  "examples": [
+   "The first pair I received was barely audible in one ear",
+   "One one ear works in the head phones,how annoying",
+   "No sound comes out of one ear piece and it's not operator error/the connections with the device",
+   "One earphone stopped working within a couple months",
+   "I have problems with most earbuds"
+  ]
+ },
+ {
+  "cluster": 164,
+  "aspect": "comfort",
+  "name_similarity": 0.507,
+  "size": 158,
+  "keywords": [
+   "left",
+   "earbud",
+   "right",
+   "bud",
+   "stopped",
+   "ear",
+   "working",
+   "died"
+  ],
+  "examples": [
+   "Left channel (ear) was not working",
+   "the occasion glitch with left earbud, a problem that was easily fixed by turning it off and back on again",
+   "Recently, the left earbud problem increased",
+   "I\u2019ve purchased \u201cwireless\u201d earbuds in the past that had a wire between the left and right and I hated that",
+   "Quite often and very randomly my left earpiece drops the volume completely to a minimum and you hear it doing it"
+  ]
+ },
+ {
+  "cluster": 165,
+  "aspect": "build",
+  "name_similarity": 0.725,
+  "size": 91,
+  "keywords": [
+   "stopped",
+   "working",
+   "month",
+   "weeks",
+   "stops",
+   "months",
+   "suddenly",
+   "worked"
+  ],
+  "examples": [
+   "No longer working",
+   "Stopped working after about 3 weeks",
+   "Cute stopped working immediately",
+   "suddenly stopped working at all",
+   "Back and forth for a month, still no resolution/replacement"
+  ]
+ },
+ {
+  "cluster": 166,
+  "aspect": "general",
+  "name_similarity": 0.398,
+  "size": 140,
+  "keywords": [
+   "disappointed",
+   "negative",
+   "surprised",
+   "pleasantly",
+   "disappoint",
+   "disappointing",
+   "upset",
+   "disappointment"
+  ],
+  "examples": [
+   "I'm very dissatisfied",
+   "Positively surprised me",
+   "So far they haven\u2019t disappointed",
+   "You won't be dissappointed, they're great",
+   "Kind of scares my that it's going to burn me or start a fire"
+  ]
+ },
+ {
+  "cluster": 167,
+  "aspect": "price",
+  "name_similarity": 0.496,
+  "size": 231,
+  "keywords": [
+   "bad",
+   "worst",
+   "best",
+   "good",
+   "terrible",
+   "lol",
+   "overall",
+   "worlds"
+  ],
+  "examples": [
+   "That\u2019s all that matters",
+   "Great at first",
+   "not for my liking",
+   "not the worst from other things I have seen and had in the past",
+   "isn't bad either"
+  ]
+ },
+ {
+  "cluster": 168,
+  "aspect": "general",
+  "name_similarity": 0.743,
+  "size": 137,
+  "keywords": [
+   "love",
+   "far",
+   "like",
+   "really",
+   "obsessed",
+   "loved",
+   "enjoy",
+   "loving"
+  ],
+  "examples": [
+   "We love them!",
+   "Love them so far!",
+   "They love them",
+   "I love them",
+   "Love the eaebuds"
+  ]
+ },
+ {
+  "cluster": 169,
+  "aspect": "general",
+  "name_similarity": 0.701,
+  "size": 128,
+  "keywords": [
+   "love",
+   "absolutely",
+   "really",
+   "wanted",
+   "like",
+   "liked",
+   "things",
+   "lllooovvveee"
+  ],
+  "examples": [
+   "I hate these",
+   "Absolutely love these",
+   "Wasn't sure I'd like these",
+   "I love everything about these they\u2019re great",
+   "Love these things"
+  ]
+ },
+ {
+  "cluster": 170,
+  "aspect": "comfort",
+  "name_similarity": 0.614,
+  "size": 171,
+  "keywords": [
+   "buds",
+   "ear",
+   "best",
+   "earpods",
+   "love",
+   "jlab",
+   "bud",
+   "earphones"
+  ],
+  "examples": [
+   "They sound about as good as a pair of analog Apple branded ear pods",
+   "These ear buds are ok",
+   "Great ear buds",
+   "I have been very pleased with these ear buds!",
+   "Very good hearing EarPods"
+  ]
+ },
+ {
+  "cluster": 171,
+  "aspect": "comfort",
+  "name_similarity": 0.598,
+  "size": 633,
+  "keywords": [
+   "earbuds",
+   "earbud",
+   "price",
+   "love",
+   "ear",
+   "spend",
+   "buds",
+   "ones"
+  ],
+  "examples": [
+   "The students like them and they are so much more comfortable than earbuds",
+   "I didn't want them using earbuds like the older kids do",
+   "Really good and it doesn't tangle up like earbuds",
+   "I like that they go over head head instead of earbuds based on her age",
+   "My earbuds are covered under warranty and they agreed to send me a new pair"
+  ]
+ },
+ {
+  "cluster": 172,
+  "aspect": "build",
+  "name_similarity": 0.694,
+  "size": 193,
+  "keywords": [
+   "working",
+   "stopped",
+   "worked",
+   "months",
+   "stop",
+   "work",
+   "wks",
+   "month"
+  ],
+  "examples": [
+   "I bought these in January, and about 2-3 uses later, they no longer worked correctly",
+   "Stopped working after 6 months and they were barely used",
+   "Did what they are supposed to do, until they stopped working on one side several months ago",
+   "After spending time fixing it, they now work and are ok for the price",
+   "While they worked, they seemed like a good deal"
+  ]
+ },
+ {
+  "cluster": 173,
+  "aspect": "general",
+  "name_similarity": 0.586,
+  "size": 222,
+  "keywords": [
+   "work",
+   "job",
+   "worked",
+   "great",
+   "fine",
+   "purpose",
+   "zone",
+   "serve"
+  ],
+  "examples": [
+   "They work great, my son loves them!!",
+   "These seem to work well for them",
+   "These work great, my son loves them!",
+   "They work, they're soft, they're cute",
+   "They worked well at first"
+  ]
+ },
+ {
+  "cluster": 174,
+  "aspect": "comfort",
+  "name_similarity": 0.766,
+  "size": 223,
+  "keywords": [
+   "hurt",
+   "ears",
+   "sore",
+   "pain",
+   "hurts",
+   "ear",
+   "hurting",
+   "minutes"
+  ],
+  "examples": [
+   "it will hurt your ears in apple device",
+   "He can wear only for few mins and then it starts hurting his ears , i can notice red marking on his ears",
+   "We tried two pairs and they hurt both my kids ears after an hour",
+   "It sounds okay\u2026 it starts to hurt my ear after a short time of having them in which is terrible in it self\u2026",
+   "not only do they hurt to have in they fall out of my ears super easily I keep having to push them back in every 2 seconds"
+  ]
+ },
+ {
+  "cluster": 175,
+  "aspect": "comfort",
+  "name_similarity": 0.694,
+  "size": 71,
+  "keywords": [
+   "hot",
+   "sweat",
+   "warm",
+   "sweaty",
+   "ears",
+   "sweating",
+   "heat",
+   "gets"
+  ],
+  "examples": [
+   "The only thing for me is I think they get a little warm on my ears",
+   "It can be that the heat makes me sweat which makes the earphones wiggle out still",
+   "They don\u2019t stay in when your ears get sweaty, could be the weight",
+   "Normally my ears get too hot",
+   "The foam ear cushions and frame are cheaply made and ineffective especially when sweating"
+  ]
+ },
+ {
+  "cluster": 176,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.706,
+  "size": 232,
+  "keywords": [
+   "background",
+   "noisy",
+   "outside",
+   "ambient",
+   "wind",
+   "office",
+   "noise",
+   "noises"
+  ],
+  "examples": [
+   "But even with my kid 2 feet away listening to K-pop, I do not hear any noise bleeding at all",
+   "Some of things I'm listening to are ASMR (very quiet sounds) videos or audio and its annoying that I can hear that over everything I'm listening to",
+   "My truck is so loud, no one even complains anymore while I drive hands free about the noise",
+   "Additionally, when outdoor they capture all the wind noise around and making it harder for the other person to understand you",
+   "Great in noisy environment without having to turn it up"
+  ]
+ },
+ {
+  "cluster": 177,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.761,
+  "size": 214,
+  "keywords": [
+   "block",
+   "blocks",
+   "blocking",
+   "noises",
+   "outside",
+   "noise",
+   "background",
+   "ambient"
+  ],
+  "examples": [
+   "Helps block out other sounds",
+   "No noise level buffer so be mindful of that",
+   "I mostly used my old buds instead of ear plugs and fit music while mountain biking and these seem to block out more exterior sound than they did",
+   "I use them at work to block out the noise and focus and they put me in my own world",
+   "They will also stop music, pause things, open apps, hang up calls and so on when I'm not touching them"
+  ]
+ },
+ {
+  "cluster": 178,
+  "aspect": "general",
+  "name_similarity": 0.655,
+  "size": 120,
+  "keywords": [
+   "reviews",
+   "try",
+   "decided",
+   "based",
+   "tried",
+   "saw",
+   "reading",
+   "read"
+  ],
+  "examples": [
+   "I ordered these based on the great reviews",
+   "Edit: After a couple months of trying different tips and just some time, I'm finding I like these just fine",
+   "These ones are the best I\u2019ve tried",
+   "I purchased them mainly for their review, both written and videos",
+   "But I will use these until I decide on something better as I think I am beyond the window of returning them for a refund"
+  ]
+ },
+ {
+  "cluster": 179,
+  "aspect": "general",
+  "name_similarity": 0.723,
+  "size": 147,
+  "keywords": [
+   "happy",
+   "glad",
+   "purchase",
+   "excited",
+   "pleased",
+   "got",
+   "satisfied",
+   "today"
+  ],
+  "examples": [
+   "When we recieved them yesterday, my class was so excited to see them and can't wait to use them when they come in today!",
+   "These were an awesome purchase",
+   "I made an awesome choice ordering these and an even better plus, I got them the same day, 5 hours after I ordered them",
+   "I was extremely excited to put these to use",
+   "I got them today and I'm in love"
+  ]
+ },
+ {
+  "cluster": 180,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.778,
+  "size": 661,
+  "keywords": [
+   "noise",
+   "cancelling",
+   "canceling",
+   "cancel",
+   "cancellation",
+   "cancelation",
+   "active",
+   "bose"
+  ],
+  "examples": [
+   "They fit well -and the kids can\u2019t \u201chear\u201d me - so they either do a good job with noise canceling or my kids are ignoring me - BOTH Great options!",
+   "Good sound and they do a decent job with noise cancellation",
+   "They have good sound and outside noise cancellation",
+   "The headphones are decent the noice Cancellation is not that great",
+   "If you want noise canceling headphones I wouldn't suggest to buy these"
+  ]
+ },
+ {
+  "cluster": 181,
+  "aspect": "comfort",
+  "name_similarity": 0.754,
+  "size": 512,
+  "keywords": [
+   "ears",
+   "fall",
+   "stay",
+   "ear",
+   "canal",
+   "falling",
+   "sit",
+   "don"
+  ],
+  "examples": [
+   "Earpieces are uncomfortable",
+   "They would slide off of his ears every time we \u201cfixed\u201d them",
+   "doesnt stay at the level you want it to on your childs ears",
+   "I have found some issues with them being able to stay in my ears",
+   "I don't fault the ear buds for that though"
+  ]
+ },
+ {
+  "cluster": 182,
+  "aspect": "price",
+  "name_similarity": 0.701,
+  "size": 141,
+  "keywords": [
+   "product",
+   "price",
+   "great",
+   "affordable",
+   "excellent",
+   "reasonable",
+   "cost",
+   "buy"
+  ],
+  "examples": [
+   "It's a great product for the price",
+   "This is a good product for the price",
+   "And I must say this was the best purchase!!!",
+   "Great price too!",
+   "It's been a great purchase and works great"
+  ]
+ },
+ {
+  "cluster": 183,
+  "aspect": "sound",
+  "name_similarity": 0.581,
+  "size": 133,
+  "keywords": [
+   "headphones",
+   "pleased",
+   "happy",
+   "overall",
+   "love",
+   "impressed",
+   "loved",
+   "really"
+  ],
+  "examples": [
+   "I am so pleased with these headphones",
+   "I\u2019m satisfied with these headphones",
+   "Great headphones so far",
+   "I was thoroughly impressed with these headphones",
+   "The headphones have held together beautifully"
+  ]
+ },
+ {
+  "cluster": 184,
+  "aspect": "general",
+  "name_similarity": 0.59,
+  "size": 154,
+  "keywords": [
+   "love",
+   "headphones",
+   "absolutely",
+   "awesome",
+   "really",
+   "amazing",
+   "bomb",
+   "headphone"
+  ],
+  "examples": [
+   "I love these headphones",
+   "We love these headphones",
+   "Love the cable!",
+   "These headphones are amazing!",
+   "Just got these headphones today!"
+  ]
+ },
+ {
+  "cluster": 185,
+  "aspect": "general",
+  "name_similarity": 0.711,
+  "size": 145,
+  "keywords": [
+   "sale",
+   "friday",
+   "black",
+   "prime",
+   "buy",
+   "amazon",
+   "buying",
+   "deal"
+  ],
+  "examples": [
+   "I only wish I had the budget this year to order more!",
+   "I bought these as a deal of the day so I only paid $8 and change, I wouldn't buy them again",
+   "Check as soon as you get them",
+   "I still don't want to buy more",
+   "Great Deal on Amazon Day"
+  ]
+ },
+ {
+  "cluster": 186,
+  "aspect": "sound",
+  "name_similarity": 0.532,
+  "size": 282,
+  "keywords": [
+   "podcasts",
+   "listen",
+   "music",
+   "books",
+   "listening",
+   "videos",
+   "audiobooks",
+   "use"
+  ],
+  "examples": [
+   "I'll keep them for music only",
+   "I use them mostly for music listening",
+   "It works so well that my coworkers have a little fun having one sided conversations with me because they know I can\u2019t hear anything once these are in and my music is playing",
+   "I needed these for school as well as to listen to my tunes",
+   "I'm just going to use them for entertainment"
+  ]
+ },
+ {
+  "cluster": 187,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.87,
+  "size": 695,
+  "keywords": [
+   "cancellation",
+   "noise",
+   "canceling",
+   "cancelling",
+   "cancelation",
+   "active",
+   "cancel",
+   "works"
+  ],
+  "examples": [
+   "Noise reduction is great!",
+   "Soft, good noise control",
+   "Not sure on the noise canceling",
+   "Not great for noise cancellation",
+   "This is an amazing product and the noise cancelling feature is amazing"
+  ]
+ },
+ {
+  "cluster": 188,
+  "aspect": "noise_cancelling",
+  "name_similarity": 0.722,
+  "size": 243,
+  "keywords": [
+   "cancellation",
+   "noise",
+   "cancelling",
+   "canceling",
+   "cancelation",
+   "quality",
+   "sound",
+   "excellent"
+  ],
+  "examples": [
+   "Sound quality, build quality, durability, comfort, noise cancelling and so on",
+   "so far the sound quality is amazing and noise canceling is on point",
+   "The sound quality is great, the noise cancellation is amazing no outside interference, the battery life is awesome",
+   "Sound canceling is amazing and the bass was like no other great buy",
+   "the design allows for better noise cancelation and offers better sound quality"
+  ]
+ },
+ {
+  "cluster": 189,
+  "aspect": "comfort",
+  "name_similarity": 0.696,
+  "size": 203,
+  "keywords": [
+   "small",
+   "ears",
+   "large",
+   "big",
+   "smaller",
+   "cups",
+   "smallest",
+   "ear"
+  ],
+  "examples": [
+   "Perfect for little ears:)",
+   "Earbuds don't work for her because along with a small head comes - suprise! - small ears :) These work great for her and fit perfectly",
+   "They are more bulky and protrude out of my ears further than others I have owned",
+   "I just wish they were smaller like the t6s bc they fit better in the ear. other than that",
+   "If you have a big ear, get these right here"
+  ]
+ },
+ {
+  "cluster": 190,
+  "aspect": "mic",
+  "name_similarity": 0.819,
+  "size": 299,
+  "keywords": [
+   "mic",
+   "microphone",
+   "built",
+   "zoom",
+   "mics",
+   "calls",
+   "microphones",
+   "voice"
+  ],
+  "examples": [
+   "be advised they have NO MIC",
+   "No speaking ability it\u2019s for music only basically",
+   "Clear sound when using either my iPhone for music and FaceTime or laptop for Zoom meetings",
+   "Good sound quality, microphone works great for online work meetings",
+   "The microphone works perfect when receiving the calls"
+  ]
+ },
+ {
+  "cluster": 191,
+  "aspect": "general",
+  "name_similarity": 0.588,
+  "size": 82,
+  "keywords": [
+   "product",
+   "love",
+   "loved",
+   "recommend",
+   "highly",
+   "enjoy",
+   "happier",
+   "item"
+  ],
+  "examples": [
+   "This product is AMAZING!",
+   "This product is very fragile, it doesn\u2019t last long!",
+   "Couldn't be happier w/ this product",
+   "I absolutely loved this product",
+   "Love this product"
+  ]
+ },
+ {
+  "cluster": 192,
+  "aspect": "price",
+  "name_similarity": 0.764,
+  "size": 92,
+  "keywords": [
+   "bucks",
+   "complain",
+   "spent",
+   "paid",
+   "spend",
+   "steal",
+   "deal",
+   "pay"
+  ],
+  "examples": [
+   "For the price- you can't ask for much more!",
+   "This is very well made and I only paid $15 making this an absolute bargain in my book",
+   "at least it's sorta cheap!\"",
+   "Good value for the $30 I paid",
+   "I also didn\u2019t want to spend more than $40"
+  ]
+ },
+ {
+  "cluster": 193,
+  "aspect": "sound",
+  "name_similarity": 0.6,
+  "size": 286,
+  "keywords": [
+   "headphones",
+   "recommend",
+   "highly",
+   "amazing",
+   "earphones",
+   "perfect",
+   "great",
+   "headphone"
+  ],
+  "examples": [
+   "I like these headphones good sound for lil ears",
+   "The headphones are great",
+   "This headphones are really good",
+   "These headphones are perfect for what they were bought for",
+   "Absolutely love these headphones! the only thing that would make these better is if they were Bluetooth"
+  ]
+ },
+ {
+  "cluster": 194,
+  "aspect": "price",
+  "name_similarity": 0.601,
+  "size": 100,
+  "keywords": [
+   "overall",
+   "product",
+   "purchase",
+   "buy",
+   "great",
+   "recommend",
+   "price",
+   "value"
+  ],
+  "examples": [
+   "Overall good product",
+   "Great quality product, fast shipment and looks very nice",
+   "Overall great product",
+   "Overall a good product for the price",
+   "Overall, a good buy for kids IMO"
+  ]
+ },
+ {
+  "cluster": 195,
+  "aspect": "general",
+  "name_similarity": 0.564,
+  "size": 117,
+  "keywords": [
+   "product",
+   "great",
+   "described",
+   "bad",
+   "thief",
+   "offline",
+   "exacas",
+   "thank"
+  ],
+  "examples": [
+   "Great \ud83d\udc4d products",
+   "Product great so far",
+   "This product works great",
+   "This is the very best",
+   "Awesome and amazing product"
+  ]
+ },
+ {
+  "cluster": 196,
+  "aspect": "price",
+  "name_similarity": 0.72,
+  "size": 338,
+  "keywords": [
+   "quality",
+   "price",
+   "item",
+   "high",
+   "good",
+   "poor",
+   "low",
+   "great"
+  ],
+  "examples": [
+   "Great quality fir a good price!",
+   "Worth the money good quality!",
+   "Either way the quality is good and they shipped super fast so thank you Amazon for saving the day!",
+   "Very good quality, thank you",
+   "the souls quality is lacking"
+  ]
+ },
+ {
+  "cluster": 197,
+  "aspect": "comfort",
+  "name_similarity": 0.578,
+  "size": 105,
+  "keywords": [
+   "sizes",
+   "different",
+   "size",
+   "pieces",
+   "ear",
+   "come",
+   "tips",
+   "sized"
+  ],
+  "examples": [
+   "It also have a range of ear plug sizes",
+   "This was despite trying different sized earbud tips",
+   "The selection/quantity of earpiece sizes that come with the earbuds is amazingly complete too",
+   "Overall 2 because they don't stay in my ears",
+   "Glad they have many sized ear tips"
+  ]
+ },
+ {
+  "cluster": 198,
+  "aspect": "comfort",
+  "name_similarity": 0.743,
+  "size": 234,
+  "keywords": [
+   "fit",
+   "fits",
+   "ears",
+   "ear",
+   "perfectly",
+   "comfortably",
+   "snug",
+   "canal"
+  ],
+  "examples": [
+   "They fit on your head and sound comes out",
+   "They fit fairly well in my ear",
+   "The only thing I would have as a negative comment is that they come out of my ear sometimes, not a really secure fit",
+   "Only drawback is gel inserts for ear fit do not always for securely in ear canal",
+   "Doesn't fit my ear :("
+  ]
+ },
+ {
+  "cluster": 199,
+  "aspect": "price",
+  "name_similarity": 0.55,
+  "size": 558,
+  "keywords": [
+   "headphones",
+   "price",
+   "cheap",
+   "expensive",
+   "looking",
+   "headphone",
+   "budget",
+   "set"
+  ],
+  "examples": [
+   "I bought a headphone for a similar price from Sam's club which is far better than this",
+   "Very good headphones for a very good price!",
+   "Affordable and tough headphones that sound great",
+   "Great headphones for th price",
+   "I'd say that it's what i'd expect with some BT headphones at this price"
+  ]
+ },
+ {
+  "cluster": 200,
+  "aspect": "sound",
+  "name_similarity": 0.693,
+  "size": 338,
+  "keywords": [
+   "headphones",
+   "quality",
+   "headphone",
+   "sound",
+   "good",
+   "build",
+   "nice",
+   "decent"
+  ],
+  "examples": [
+   "My daughter is very pleased with the quality and sound of these headphones",
+   "The sound quality is amazing and works well with his tablet, I decided to use them to listen to music and I must say they are up there with my wireless Beat earphones",
+   "The headphones were great until the metal piece that fits into the headphone jack just broke unexpectedly after 4 months",
+   "Love the look and fit of these headphones for my son- noise cancellation and sound quality were great throughout our flight and the fabric cord is excellent",
+   "Very nice headphones"
+  ]
+ },
+ {
+  "cluster": 201,
+  "aspect": "sound",
+  "name_similarity": 0.676,
+  "size": 380,
+  "keywords": [
+   "music",
+   "listen",
+   "listening",
+   "hear",
+   "playing",
+   "sounds",
+   "rock",
+   "tunes"
+  ],
+  "examples": [
+   "Perfect for my car so my girls can watch a movie while I listen to music",
+   "its good if you turn up youre music load, it leaks through",
+   "Sound is great for the music I listen to (Rock and metal)",
+   "Just for music",
+   "Very nice for music and phone calls"
+  ]
+ },
+ {
+  "cluster": 202,
+  "aspect": "price",
+  "name_similarity": 0.857,
+  "size": 317,
+  "keywords": [
+   "price",
+   "expect",
+   "bad",
+   "deal",
+   "cheap",
+   "expected",
+   "especially",
+   "pricey"
+  ],
+  "examples": [
+   "Impressive considering the price",
+   "great price for childrens use school and home",
+   "Not too bad considering the price I guess",
+   "For the price, I didn't expect much",
+   "The price was moderate in price and for good reason"
+  ]
+ },
+ {
+  "cluster": 203,
+  "aspect": "price",
+  "name_similarity": 0.837,
+  "size": 72,
+  "keywords": [
+   "value",
+   "money",
+   "great",
+   "price",
+   "certainly",
+   "deal",
+   "good",
+   "overall"
+  ],
+  "examples": [
+   "Great deal for the money",
+   "A good buy",
+   "Value for money ***",
+   "Good purchase for the money",
+   "Great value , great product"
+  ]
+ },
+ {
+  "cluster": 204,
+  "aspect": "general",
+  "name_similarity": 0.584,
+  "size": 147,
+  "keywords": [
+   "happy",
+   "purchase",
+   "glad",
+   "overall",
+   "bang",
+   "buck",
+   "buy",
+   "extremely"
+  ],
+  "examples": [
+   "Nice , my child very happy with this item",
+   "Very happy with this purchase",
+   "We\u2019re very happy with this purchase!!",
+   "Very happy with this purchase",
+   "I am happy with my purchase"
+  ]
+ },
+ {
+  "cluster": 205,
+  "aspect": "general",
+  "name_similarity": 0.53,
+  "size": 97,
+  "keywords": [
+   "satisfied",
+   "pleased",
+   "purchase",
+   "overall",
+   "impressed",
+   "far",
+   "productivity",
+   "aam"
+  ],
+  "examples": [
+   "Very pleased with the construction",
+   "Very pleased with this purchase",
+   "Very satisfied with this product",
+   "Si far, I am very satisfied!",
+   "Satisfied with price and functionality"
+  ]
+ },
+ {
+  "cluster": 206,
+  "aspect": "mic",
+  "name_similarity": 0.652,
+  "size": 152,
+  "keywords": [
+   "hear",
+   "voices",
+   "couldn",
+   "talking",
+   "people",
+   "typing",
+   "thing",
+   "wind"
+  ],
+  "examples": [
+   "It doesn\u2019t even sound like the people are singing the voices are so low",
+   "I can hear everything she is listening to",
+   "still at a safe level they can't hear me",
+   "Can\u2019t hear them over the mower",
+   "Depending on the volume you set them on, you can/cannot hear the noise of your footfall"
+  ]
+ },
+ {
+  "cluster": 207,
+  "aspect": "mic",
+  "name_similarity": 0.851,
+  "size": 267,
+  "keywords": [
+   "voice",
+   "hear",
+   "person",
+   "talking",
+   "phone",
+   "calls",
+   "clearly",
+   "caller"
+  ],
+  "examples": [
+   "One thing I don't like is that I was on a phone call outside and my friend complained that passing cars were very prominent in the microphone, so I'm guessing they don't isolate voices very well",
+   "My own voice sounded muffled to myself even",
+   "I had my phone only at half volume and couldn'thear my wife talking to me she had a wave at me to get my attention",
+   "When I was talking on the phone I was in a very quiet room",
+   "As far as the cons, the only downside is that when on a call I've been told by the other person on the other line- can hear the background noise clearly- and had made it difficult to hear me"
+  ]
+ },
+ {
+  "cluster": 208,
+  "aspect": "mic",
+  "name_similarity": 0.715,
+  "size": 240,
+  "keywords": [
+   "calls",
+   "phone",
+   "hands",
+   "free",
+   "answer",
+   "telephone",
+   "answering",
+   "conference"
+  ],
+  "examples": [
+   "the person on the other end of the call was very impressed",
+   "I use them on long telephone conversations which leaves my hands free!",
+   "was a little worse on phone calls",
+   "Not great for phone calls",
+   "This is not good at all during a phone conversation using them"
+  ]
+ },
+ {
+  "cluster": 209,
+  "aspect": "mic",
+  "name_similarity": 0.741,
+  "size": 95,
+  "keywords": [
+   "calls",
+   "phone",
+   "quality",
+   "muffled",
+   "clarity",
+   "voice",
+   "clear",
+   "audio"
+  ],
+  "examples": [
+   "I was blown away by the sound quality & the noise reduction that something so small could make such a big difference in the quality of my music and the quality of the phone calls - not only for me",
+   "when I tried using them for a phone call, the sound quality on both person's end was muffled, like talking in a box",
+   "But other than that, has good sound and no bad reports from friends that I talk to",
+   "The sound quality was excellent and people could hear me when I was using them to talk on the phone",
+   "Apparently the sound quality from the other end of the phone conversation is not a clear"
+  ]
+ },
+ {
+  "cluster": 210,
+  "aspect": "price",
+  "name_similarity": 0.717,
+  "size": 315,
+  "keywords": [
+   "worth",
+   "price",
+   "money",
+   "value",
+   "paid",
+   "cost",
+   "deal",
+   "think"
+  ],
+  "examples": [
+   "For that price, to make it 2 years and the outer parts held up fantastic, I'll buy them again",
+   "Wow for the price these are great",
+   "for the price they work great and are a good value",
+   "They were certainly worth the price",
+   "I tried them out and the quality is great for the price"
+  ]
+ },
+ {
+  "cluster": 211,
+  "aspect": "price",
+  "name_similarity": 0.763,
+  "size": 233,
+  "keywords": [
+   "cheap",
+   "cost",
+   "pricey",
+   "sale",
+   "cheaper",
+   "expensive",
+   "paid",
+   "ones"
+  ],
+  "examples": [
+   "Pas and other materials are acceptable for the price",
+   "For the price, you really can't do any better",
+   "I didn\u2019t want to spend a ton of money because of what they\u2019d be used for",
+   "I needed them to be not so expensive",
+   "I've purchased these in the past for as low as $8"
+  ]
+ }
+]

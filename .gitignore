@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+# 62 MB embedding cache; run_pipeline.py rebuilds it in about a minute
+artifacts/embeddings.npy
+# working files for the video
+presentation/build/

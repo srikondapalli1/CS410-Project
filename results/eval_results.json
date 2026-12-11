@@ -1,0 +1,728 @@
+{
+ "n_labeled": 200,
+ "semantic": {
+  "aspect": {
+   "accuracy": 0.63,
+   "macro_f1": 0.569,
+   "per_label": {
+    "sound": {
+     "precision": 0.571,
+     "recall": 0.8,
+     "f1": 0.667,
+     "support": 30
+    },
+    "comfort": {
+     "precision": 0.412,
+     "recall": 0.538,
+     "f1": 0.467,
+     "support": 26
+    },
+    "battery": {
+     "precision": 0.778,
+     "recall": 0.875,
+     "f1": 0.824,
+     "support": 8
+    },
+    "build": {
+     "precision": 0.6,
+     "recall": 0.3,
+     "f1": 0.4,
+     "support": 20
+    },
+    "price": {
+     "precision": 0.368,
+     "recall": 0.583,
+     "f1": 0.452,
+     "support": 12
+    },
+    "shipping": {
+     "precision": 0.5,
+     "recall": 0.4,
+     "f1": 0.444,
+     "support": 5
+    },
+    "other": {
+     "precision": 0.805,
+     "recall": 0.667,
+     "f1": 0.729,
+     "support": 99
+    }
+   }
+  },
+  "sentiment": {
+   "accuracy": 0.81,
+   "macro_f1": 0.776,
+   "per_label": {
+    "positive": {
+     "precision": 0.876,
+     "recall": 0.902,
+     "f1": 0.889,
+     "support": 102
+    },
+    "negative": {
+     "precision": 0.894,
+     "recall": 0.778,
+     "f1": 0.832,
+     "support": 54
+    },
+    "mixed": {
+     "precision": 0.583,
+     "recall": 0.636,
+     "f1": 0.609,
+     "support": 44
+    }
+   }
+  },
+  "opinion_recovery": {
+   "sound": {
+    "positive": "17/20",
+    "negative": "4/8"
+   },
+   "comfort": {
+    "positive": "3/11",
+    "negative": "5/11"
+   },
+   "battery": {
+    "positive": "4/4",
+    "negative": "1/2"
+   },
+   "build": {
+    "positive": "4/9",
+    "negative": "2/11"
+   },
+   "price": {
+    "positive": "7/11",
+    "negative": "0/1"
+   }
+  },
+  "polarization_flags": {
+   "sound": {
+    "pos": 30,
+    "neg": 6,
+    "polarized": false
+   },
+   "comfort": {
+    "pos": 13,
+    "neg": 8,
+    "polarized": true
+   },
+   "battery": {
+    "pos": 4,
+    "neg": 3,
+    "polarized": true
+   },
+   "build": {
+    "pos": 5,
+    "neg": 3,
+    "polarized": true
+   },
+   "price": {
+    "pos": 14,
+    "neg": 4,
+    "polarized": false
+   }
+  }
+ },
+ "keyword": {
+  "aspect": {
+   "accuracy": 0.72,
+   "macro_f1": 0.638,
+   "per_label": {
+    "sound": {
+     "precision": 0.731,
+     "recall": 0.633,
+     "f1": 0.679,
+     "support": 30
+    },
+    "comfort": {
+     "precision": 0.652,
+     "recall": 0.577,
+     "f1": 0.612,
+     "support": 26
+    },
+    "battery": {
+     "precision": 0.571,
+     "recall": 1.0,
+     "f1": 0.727,
+     "support": 8
+    },
+    "build": {
+     "precision": 0.5,
+     "recall": 0.5,
+     "f1": 0.5,
+     "support": 20
+    },
+    "price": {
+     "precision": 0.857,
+     "recall": 0.5,
+     "f1": 0.632,
+     "support": 12
+    },
+    "shipping": {
+     "precision": 0.667,
+     "recall": 0.4,
+     "f1": 0.5,
+     "support": 5
+    },
+    "other": {
+     "precision": 0.785,
+     "recall": 0.848,
+     "f1": 0.816,
+     "support": 99
+    }
+   }
+  },
+  "sentiment": {
+   "accuracy": 0.615,
+   "macro_f1": 0.571,
+   "per_label": {
+    "positive": {
+     "precision": 0.743,
+     "recall": 0.735,
+     "f1": 0.739,
+     "support": 102
+    },
+    "negative": {
+     "precision": 0.611,
+     "recall": 0.407,
+     "f1": 0.489,
+     "support": 54
+    },
+    "mixed": {
+     "precision": 0.413,
+     "recall": 0.591,
+     "f1": 0.486,
+     "support": 44
+    }
+   }
+  },
+  "opinion_recovery": {
+   "sound": {
+    "positive": "9/20",
+    "negative": "1/8"
+   },
+   "comfort": {
+    "positive": "4/11",
+    "negative": "1/11"
+   },
+   "battery": {
+    "positive": "2/4",
+    "negative": "2/2"
+   },
+   "build": {
+    "positive": "4/9",
+    "negative": "3/11"
+   },
+   "price": {
+    "positive": "5/11",
+    "negative": "0/1"
+   }
+  },
+  "polarization_flags": {
+   "sound": {
+    "pos": 18,
+    "neg": 3,
+    "polarized": false
+   },
+   "comfort": {
+    "pos": 12,
+    "neg": 3,
+    "polarized": false
+   },
+   "battery": {
+    "pos": 6,
+    "neg": 6,
+    "polarized": true
+   },
+   "build": {
+    "pos": 12,
+    "neg": 5,
+    "polarized": false
+   },
+   "price": {
+    "pos": 5,
+    "neg": 1,
+    "polarized": false
+   }
+  }
+ },
+ "gold_polarization_flags": {
+  "sound": {
+   "pos": 20,
+   "neg": 8,
+   "polarized": false
+  },
+  "comfort": {
+   "pos": 11,
+   "neg": 11,
+   "polarized": true
+  },
+  "battery": {
+   "pos": 4,
+   "neg": 2,
+   "polarized": true
+  },
+  "build": {
+   "pos": 9,
+   "neg": 11,
+   "polarized": true
+  },
+  "price": {
+   "pos": 11,
+   "neg": 1,
+   "polarized": false
+  }
+ },
+ "disagreements": {
+  "n_opinionated": 88,
+  "semantic_right_keyword_wrong": 15,
+  "keyword_right_semantic_wrong": 12,
+  "both_right": 38,
+  "both_wrong": 23,
+  "sem_only_examples": [
+   {
+    "text": "if I am laying down, sometimes they slip off",
+    "aspect": "comfort",
+    "sentiment": "negative",
+    "sem_eval_aspect": "comfort",
+    "kw_eval_aspect": "other"
+   },
+   {
+    "text": "All I have to say is really good bang for your buck",
+    "aspect": "price",
+    "sentiment": "positive",
+    "sem_eval_aspect": "price",
+    "kw_eval_aspect": "other"
+   },
+   {
+    "text": "Really cheap product - my daughter was so sad that they broke so quickly",
+    "aspect": "build",
+    "sentiment": "negative",
+    "sem_eval_aspect": "build",
+    "kw_eval_aspect": "price"
+   },
+   {
+    "text": "The sound quality is not as good as my Dizio wireless headphones",
+    "aspect": "sound",
+    "sentiment": "negative",
+    "sem_eval_aspect": "sound",
+    "kw_eval_aspect": "build"
+   },
+   {
+    "text": "Great sound quality",
+    "aspect": "sound",
+    "sentiment": "positive",
+    "sem_eval_aspect": "sound",
+    "kw_eval_aspect": "build"
+   },
+   {
+    "text": "Amazing sound quality!!",
+    "aspect": "sound",
+    "sentiment": "positive",
+    "sem_eval_aspect": "sound",
+    "kw_eval_aspect": "build"
+   }
+  ],
+  "kw_only_examples": [
+   {
+    "text": "Cheap, flimsy crap",
+    "aspect": "build",
+    "sentiment": "negative",
+    "sem_eval_aspect": "price",
+    "kw_eval_aspect": "build"
+   },
+   {
+    "text": "Whether it\u2019s one ear or both, I still can\u2019t hear clearly even with the volume turned all the way up",
+    "aspect": "sound",
+    "sentiment": "negative",
+    "sem_eval_aspect": "comfort",
+    "kw_eval_aspect": "sound"
+   },
+   {
+    "text": "The first is when the earphones themselves begin to vibrate against your skin, and the second is when the music or sound starts to distort",
+    "aspect": "sound",
+    "sentiment": "negative",
+    "sem_eval_aspect": "comfort",
+    "kw_eval_aspect": "sound"
+   },
+   {
+    "text": "Sticky cord and just okay sound",
+    "aspect": "build",
+    "sentiment": "negative",
+    "sem_eval_aspect": "sound",
+    "kw_eval_aspect": "build"
+   },
+   {
+    "text": "this is the second pair that has broken on the right side in the same spot",
+    "aspect": "build",
+    "sentiment": "negative",
+    "sem_eval_aspect": "other",
+    "kw_eval_aspect": "build"
+   },
+   {
+    "text": "Furthermore, the Backbeat pro is the coolest on my ears of any of the headphones I'm comparing",
+    "aspect": "comfort",
+    "sentiment": "positive",
+    "sem_eval_aspect": "sound",
+    "kw_eval_aspect": "comfort"
+   }
+  ]
+ },
+ "ablation": [
+  {
+   "aspects": "semantic",
+   "sentiment": "transformer",
+   "opinions_recovered": "47/88",
+   "polarized_flags_matching_gold": "5/5"
+  },
+  {
+   "aspects": "semantic",
+   "sentiment": "lexicon",
+   "opinions_recovered": "34/88",
+   "polarized_flags_matching_gold": "3/5"
+  },
+  {
+   "aspects": "keyword",
+   "sentiment": "transformer",
+   "opinions_recovered": "44/88",
+   "polarized_flags_matching_gold": "4/5"
+  },
+  {
+   "aspects": "keyword",
+   "sentiment": "lexicon",
+   "opinions_recovered": "31/88",
+   "polarized_flags_matching_gold": "3/5"
+  }
+ ],
+ "corpus_semantic": [
+  {
+   "aspect": "build",
+   "n_clauses": 2499,
+   "n_pos": 860,
+   "n_neg": 855,
+   "pos_share": 0.5014577259475219,
+   "neg_share": 0.49854227405247814,
+   "mean_score": 0.040963951498270035,
+   "std_score": 0.6228213906288147,
+   "balance": 0.9970845481049563,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "mic",
+   "n_clauses": 1500,
+   "n_pos": 503,
+   "n_neg": 522,
+   "pos_share": 0.49073170731707316,
+   "neg_share": 0.5092682926829268,
+   "mean_score": 0.034218840301036835,
+   "std_score": 0.6265149116516113,
+   "balance": 0.9814634146341463,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "comfort",
+   "n_clauses": 7605,
+   "n_pos": 3515,
+   "n_neg": 2176,
+   "pos_share": 0.6176418907046213,
+   "neg_share": 0.38235810929537867,
+   "mean_score": 0.1886754184961319,
+   "std_score": 0.6497402787208557,
+   "balance": 0.7647162185907573,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "connectivity",
+   "n_clauses": 2222,
+   "n_pos": 996,
+   "n_neg": 602,
+   "pos_share": 0.623279098873592,
+   "neg_share": 0.376720901126408,
+   "mean_score": 0.17108753323554993,
+   "std_score": 0.6128519177436829,
+   "balance": 0.753441802252816,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "battery",
+   "n_clauses": 1991,
+   "n_pos": 954,
+   "n_neg": 510,
+   "pos_share": 0.6516393442622951,
+   "neg_share": 0.3483606557377049,
+   "mean_score": 0.22456063330173492,
+   "std_score": 0.633590042591095,
+   "balance": 0.6967213114754098,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "noise_cancelling",
+   "n_clauses": 2116,
+   "n_pos": 1034,
+   "n_neg": 536,
+   "pos_share": 0.6585987261146496,
+   "neg_share": 0.3414012738853503,
+   "mean_score": 0.23322021961212158,
+   "std_score": 0.6358189582824707,
+   "balance": 0.6828025477707007,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "controls",
+   "n_clauses": 1891,
+   "n_pos": 315,
+   "n_neg": 902,
+   "pos_share": 0.25883319638455216,
+   "neg_share": 0.7411668036154478,
+   "mean_score": -0.20451399683952332,
+   "std_score": 0.5181959867477417,
+   "balance": 0.5176663927691043,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "sound",
+   "n_clauses": 8794,
+   "n_pos": 5503,
+   "n_neg": 1701,
+   "pos_share": 0.7638811771238201,
+   "neg_share": 0.2361188228761799,
+   "mean_score": 0.4147684872150421,
+   "std_score": 0.6462187170982361,
+   "balance": 0.4722376457523598,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "price",
+   "n_clauses": 3368,
+   "n_pos": 2170,
+   "n_neg": 633,
+   "pos_share": 0.7741705315733143,
+   "neg_share": 0.2258294684266857,
+   "mean_score": 0.426410049200058,
+   "std_score": 0.6301758289337158,
+   "balance": 0.45165893685337144,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "other",
+   "n_clauses": 3371,
+   "n_pos": 1008,
+   "n_neg": 979,
+   "pos_share": 0.5072974333165576,
+   "neg_share": 0.49270256668344237,
+   "mean_score": 0.04510542005300522,
+   "std_score": 0.5601214170455933,
+   "balance": 0.9854051333668847,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": false
+  },
+  {
+   "aspect": "shipping",
+   "n_clauses": 1111,
+   "n_pos": 465,
+   "n_neg": 329,
+   "pos_share": 0.5856423173803527,
+   "neg_share": 0.41435768261964734,
+   "mean_score": 0.1500014215707779,
+   "std_score": 0.6498481035232544,
+   "balance": 0.8287153652392947,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": false
+  },
+  {
+   "aspect": "general",
+   "n_clauses": 5327,
+   "n_pos": 3767,
+   "n_neg": 722,
+   "pos_share": 0.839162396970372,
+   "neg_share": 0.160837603029628,
+   "mean_score": 0.5293433666229248,
+   "std_score": 0.5967745184898376,
+   "balance": 0.3216752060592559,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": false
+  }
+ ],
+ "corpus_keyword": [
+  {
+   "aspect": "controls",
+   "n_clauses": 872,
+   "n_pos": 380,
+   "n_neg": 226,
+   "pos_share": 0.6270627062706271,
+   "neg_share": 0.37293729372937295,
+   "mean_score": 0.13316650371785937,
+   "std_score": 0.4025197374166049,
+   "balance": 0.7458745874587458,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "mic",
+   "n_clauses": 971,
+   "n_pos": 454,
+   "n_neg": 214,
+   "pos_share": 0.6796407185628742,
+   "neg_share": 0.3203592814371258,
+   "mean_score": 0.1592123752443158,
+   "std_score": 0.407084936999473,
+   "balance": 0.6407185628742516,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "build",
+   "n_clauses": 2894,
+   "n_pos": 1600,
+   "n_neg": 718,
+   "pos_share": 0.6902502157031924,
+   "neg_share": 0.3097497842968076,
+   "mean_score": 0.1962049606560684,
+   "std_score": 0.41925521573299573,
+   "balance": 0.6194995685936152,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "connectivity",
+   "n_clauses": 2479,
+   "n_pos": 1118,
+   "n_neg": 487,
+   "pos_share": 0.6965732087227414,
+   "neg_share": 0.3034267912772586,
+   "mean_score": 0.16433410754766764,
+   "std_score": 0.39002131759599107,
+   "balance": 0.6068535825545172,
+   "polarized": true,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "battery",
+   "n_clauses": 2656,
+   "n_pos": 1305,
+   "n_neg": 519,
+   "pos_share": 0.7154605263157895,
+   "neg_share": 0.2845394736842105,
+   "mean_score": 0.20147130374513147,
+   "std_score": 0.4073709516430801,
+   "balance": 0.569078947368421,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "noise_cancelling",
+   "n_clauses": 2171,
+   "n_pos": 1298,
+   "n_neg": 499,
+   "pos_share": 0.7223149693934335,
+   "neg_share": 0.2776850306065665,
+   "mean_score": 0.2404975587228788,
+   "std_score": 0.4280490925005191,
+   "balance": 0.5553700612131329,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "comfort",
+   "n_clauses": 4839,
+   "n_pos": 2815,
+   "n_neg": 964,
+   "pos_share": 0.744906059804181,
+   "neg_share": 0.255093940195819,
+   "mean_score": 0.25229162134620103,
+   "std_score": 0.4401067900983952,
+   "balance": 0.510187880391638,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "sound",
+   "n_clauses": 3984,
+   "n_pos": 2417,
+   "n_neg": 662,
+   "pos_share": 0.7849951282884053,
+   "neg_share": 0.2150048717115947,
+   "mean_score": 0.2649093886016935,
+   "std_score": 0.3981827446074684,
+   "balance": 0.4300097434231893,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "price",
+   "n_clauses": 2861,
+   "n_pos": 1988,
+   "n_neg": 357,
+   "pos_share": 0.8477611940298507,
+   "neg_share": 0.15223880597014924,
+   "mean_score": 0.32921679057075853,
+   "std_score": 0.37644249696045906,
+   "balance": 0.30447761194029854,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": true
+  },
+  {
+   "aspect": "shipping",
+   "n_clauses": 1097,
+   "n_pos": 518,
+   "n_neg": 177,
+   "pos_share": 0.7453237410071942,
+   "neg_share": 0.25467625899280577,
+   "mean_score": 0.1740209677598277,
+   "std_score": 0.37578989381641487,
+   "balance": 0.5093525179856115,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": false
+  },
+  {
+   "aspect": "other",
+   "n_clauses": 16971,
+   "n_pos": 8070,
+   "n_neg": 2513,
+   "pos_share": 0.7625437021638477,
+   "neg_share": 0.23745629783615232,
+   "mean_score": 0.18618003947636375,
+   "std_score": 0.3514472811900393,
+   "balance": 0.4749125956723046,
+   "polarized": false,
+   "enough_data": true,
+   "product_aspect": false
+  }
+ ],
+ "corpus_coverage": {
+  "semantic_other_share": 0.393,
+  "keyword_other_share": 0.561,
+  "n_clauses": 41795
+ }
+}
